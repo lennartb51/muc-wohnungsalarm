@@ -1,8 +1,8 @@
 # Adapter-Statistik
 
-_Auto-generiert. Letzter Run: 2026-11-29T11:01:57+00:00_  
+_Auto-generiert. Letzter Run: 2026-11-29T11:04:24+00:00_  
 _Total Runs: 19463_  
-_Letzte Run-Zusammenfassung: 464 scraped, 1 matches, 1 sent_
+_Letzte Run-Zusammenfassung: 466 scraped, 0 matches, 0 sent_
 
 ## Adapter-Übersicht
 
@@ -35,7 +35,7 @@ _Letzte Run-Zusammenfassung: 464 scraped, 1 matches, 1 sent_
 | Chalet Immobilien | 108608 | 5.6 | 19447/19463 | vor 0min | 🟢 aktiv |
 | Rosenberger Immobilien | 107443 | 5.5 | 19393/19463 | vor 0min | 🟢 aktiv |
 | EP Immobilien | 106340 | 5.5 | 19189/19463 | vor 0min | 🟢 aktiv |
-| ImmoSmart | 102512 | 5.3 | 17811/19463 | vor 14min | 🟢 aktiv |
+| ImmoSmart | 102515 | 5.3 | 17812/19463 | vor 0min | 🟢 aktiv |
 | Sedlmayr AG | 96798 | 5.0 | 18899/19463 | vor 0min | 🟢 aktiv |
 | Norbert Marte Immobilien | 90557 | 4.7 | 9887/19463 | vor 0min | 🟢 aktiv |
 | DIBAG | 76132 | 3.9 | 19033/19463 | vor 0min | 🟢 aktiv |
@@ -64,7 +64,7 @@ _Letzte Run-Zusammenfassung: 464 scraped, 1 matches, 1 sent_
 | Isar Wohnbaugenossenschaft (IWG) | 11548 | 1.0 | 11548/12151 | vor 3d | 🟡 inaktiv (lange leer) |
 | Egger Immobilien | 8452 | 0.4 | 8452/19463 | vor 108d | 🟡 inaktiv (lange leer) |
 | Immobilie1 | 5144 | 0.3 | 5144/19463 | vor 55d | 🟡 inaktiv (lange leer) |
-| Email Inbox | 2520 | 0.1 | 2006/19463 | vor 0min | 🟢 aktiv |
+| Email Inbox | 2519 | 0.1 | 2005/19463 | vor 2h | 🟢 aktiv |
 | Schmid Stefan Hausverwaltung | 2001 | 0.1 | 1234/19463 | vor 0min | 🟢 aktiv |
 | EBM München | 1697 | 0.1 | 1690/19463 | vor 3d | 🟡 inaktiv (lange leer) |
 | Friedl Maier Immobilien | 487 | 0.0 | 487/19463 | vor 59d | 🟡 inaktiv (lange leer) |
