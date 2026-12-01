@@ -1,6 +1,6 @@
 # Adapter-Statistik
 
-_Auto-generiert. Letzter Run: 2026-12-01T15:01:02+00:00_  
+_Auto-generiert. Letzter Run: 2026-12-01T15:03:50+00:00_  
 _Total Runs: 19675_  
 _Letzte Run-Zusammenfassung: 468 scraped, 0 matches, 0 sent_
 
@@ -52,7 +52,7 @@ _Letzte Run-Zusammenfassung: 468 scraped, 0 matches, 0 sent_
 | HI Wohnbau | 38498 | 2.0 | 19662/19675 | vor 0min | 🟢 aktiv |
 | KLN Immobilien | 34063 | 1.7 | 17390/19675 | vor 0min | 🟢 aktiv |
 | Südhausbau | 30289 | 1.5 | 18999/19675 | vor 0min | 🟢 aktiv |
-| Eichler Immobilien | 26754 | 1.4 | 12683/19675 | vor 56d | 🟡 inaktiv (lange leer) |
+| Eichler Immobilien | 26754 | 1.4 | 12683/19675 | vor 57d | 🟡 inaktiv (lange leer) |
 | DAHLER München | 19655 | 1.0 | 19655/19675 | vor 0min | 🟢 aktiv |
 | Vonovia | 19654 | 1.0 | 19654/19675 | vor 0min | 🟢 aktiv |
 | Maier Immobilien | 19373 | 1.0 | 19373/19675 | vor 0min | 🟢 aktiv |
@@ -64,9 +64,9 @@ _Letzte Run-Zusammenfassung: 468 scraped, 0 matches, 0 sent_
 | Isar Wohnbaugenossenschaft (IWG) | 11548 | 0.9 | 11548/12363 | vor 6d | 🟡 inaktiv (lange leer) |
 | Egger Immobilien | 8452 | 0.4 | 8452/19675 | vor 110d | 🟡 inaktiv (lange leer) |
 | Immobilie1 | 5144 | 0.3 | 5144/19675 | vor 57d | 🟡 inaktiv (lange leer) |
-| Email Inbox | 2567 | 0.1 | 2035/19675 | vor 13min | 🟢 aktiv |
+| Email Inbox | 2567 | 0.1 | 2035/19675 | vor 16min | 🟢 aktiv |
 | Schmid Stefan Hausverwaltung | 2208 | 0.1 | 1441/19675 | vor 0min | 🟢 aktiv |
-| EBM München | 1712 | 0.1 | 1705/19675 | vor 13min | 🟢 aktiv |
+| EBM München | 1712 | 0.1 | 1705/19675 | vor 16min | 🟢 aktiv |
 | Friedl Maier Immobilien | 487 | 0.0 | 487/19675 | vor 62d | 🟡 inaktiv (lange leer) |
 | Immowelt | 64 | 0.0 | 2/19675 | vor 139d | 🟡 inaktiv (lange leer) |
 | Drescher Immobilien | 20 | 10.0 | 2/2 | vor 195d | 🟢 aktiv |
