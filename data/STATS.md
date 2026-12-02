@@ -1,8 +1,8 @@
 # Adapter-Statistik
 
-_Auto-generiert. Letzter Run: 2026-12-02T13:03:16+00:00_  
+_Auto-generiert. Letzter Run: 2026-12-02T13:05:36+00:00_  
 _Total Runs: 19763_  
-_Letzte Run-Zusammenfassung: 459 scraped, 1 matches, 1 sent_
+_Letzte Run-Zusammenfassung: 459 scraped, 0 matches, 0 sent_
 
 ## Adapter-Übersicht
 
@@ -16,10 +16,10 @@ _Letzte Run-Zusammenfassung: 459 scraped, 1 matches, 1 sent_
 | Pandion Service | 552796 | 28.0 | 19757/19763 | vor 0min | 🟢 aktiv |
 | ohne-makler.net | 474139 | 24.0 | 19756/19763 | vor 0min | 🟢 aktiv |
 | Nuroa | 439514 | 22.2 | 19628/19763 | vor 0min | 🟢 aktiv |
-| Immobilo | 409712 | 20.7 | 19735/19763 | vor 0min | 🟢 aktiv |
+| Immobilo | 409713 | 20.7 | 19735/19763 | vor 0min | 🟢 aktiv |
 | SZ Immobilien | 405668 | 20.5 | 19741/19763 | vor 0min | 🟢 aktiv |
 | WG-Gesucht | 397936 | 20.1 | 14314/19763 | vor 48d | 🟡 inaktiv (lange leer) |
-| Idowa | 397145 | 20.1 | 19738/19763 | vor 0min | 🟢 aktiv |
+| Idowa | 397146 | 20.1 | 19738/19763 | vor 0min | 🟢 aktiv |
 | FAZ Immobilien | 377612 | 19.1 | 19736/19763 | vor 0min | 🟢 aktiv |
 | BVK Immobilien | 316228 | 25.4 | 12427/12451 | vor 0min | 🟢 aktiv |
 | Engel & Völkers | 313045 | 15.8 | 19656/19763 | vor 0min | 🟢 aktiv |
@@ -47,7 +47,7 @@ _Letzte Run-Zusammenfassung: 459 scraped, 1 matches, 1 sent_
 | KSWM | 55659 | 2.8 | 18645/19763 | vor 0min | 🟢 aktiv |
 | Kleinanzeigen | 51249 | 2.6 | 10592/19763 | vor 92d | 🟡 inaktiv (lange leer) |
 | Alsaol | 50217 | 2.5 | 19749/19763 | vor 0min | 🟢 aktiv |
-| Scheel Immobilien | 47275 | 2.4 | 19541/19763 | vor 0min | 🟢 aktiv |
+| Scheel Immobilien | 47274 | 2.4 | 19541/19763 | vor 0min | 🟢 aktiv |
 | Rogers Immobilien | 40507 | 2.0 | 19513/19763 | vor 0min | 🟢 aktiv |
 | HI Wohnbau | 38938 | 2.0 | 19750/19763 | vor 0min | 🟢 aktiv |
 | KLN Immobilien | 34256 | 1.7 | 17455/19763 | vor 0min | 🟢 aktiv |
@@ -64,7 +64,7 @@ _Letzte Run-Zusammenfassung: 459 scraped, 1 matches, 1 sent_
 | Isar Wohnbaugenossenschaft (IWG) | 11548 | 0.9 | 11548/12451 | vor 6d | 🟡 inaktiv (lange leer) |
 | Egger Immobilien | 8452 | 0.4 | 8452/19763 | vor 111d | 🟡 inaktiv (lange leer) |
 | Immobilie1 | 5144 | 0.3 | 5144/19763 | vor 58d | 🟡 inaktiv (lange leer) |
-| Email Inbox | 2578 | 0.1 | 2045/19763 | vor 0min | 🟢 aktiv |
+| Email Inbox | 2577 | 0.1 | 2044/19763 | vor 3h | 🟢 aktiv |
 | Schmid Stefan Hausverwaltung | 2295 | 0.1 | 1528/19763 | vor 0min | 🟢 aktiv |
 | EBM München | 1712 | 0.1 | 1705/19763 | vor 22h | 🟢 aktiv |
 | Friedl Maier Immobilien | 487 | 0.0 | 487/19763 | vor 63d | 🟡 inaktiv (lange leer) |
