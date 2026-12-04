@@ -1,6 +1,6 @@
 # Adapter-Statistik
 
-_Auto-generiert. Letzter Run: 2026-12-04T17:47:41+00:00_  
+_Auto-generiert. Letzter Run: 2026-12-04T17:50:08+00:00_  
 _Total Runs: 19976_  
 _Letzte Run-Zusammenfassung: 464 scraped, 0 matches, 0 sent_
 
@@ -47,7 +47,7 @@ _Letzte Run-Zusammenfassung: 464 scraped, 0 matches, 0 sent_
 | KSWM | 56913 | 2.8 | 18858/19976 | vor 0min | 🟢 aktiv |
 | Kleinanzeigen | 51249 | 2.6 | 10592/19976 | vor 94d | 🟡 inaktiv (lange leer) |
 | Alsaol | 50430 | 2.5 | 19962/19976 | vor 0min | 🟢 aktiv |
-| Scheel Immobilien | 47813 | 2.4 | 19754/19976 | vor 0min | 🟢 aktiv |
+| Scheel Immobilien | 47812 | 2.4 | 19754/19976 | vor 0min | 🟢 aktiv |
 | Rogers Immobilien | 40719 | 2.0 | 19725/19976 | vor 0min | 🟢 aktiv |
 | HI Wohnbau | 40003 | 2.0 | 19963/19976 | vor 0min | 🟢 aktiv |
 | KLN Immobilien | 35009 | 1.8 | 17666/19976 | vor 0min | 🟢 aktiv |
@@ -55,7 +55,7 @@ _Letzte Run-Zusammenfassung: 464 scraped, 0 matches, 0 sent_
 | Eichler Immobilien | 26754 | 1.3 | 12683/19976 | vor 60d | 🟡 inaktiv (lange leer) |
 | DAHLER München | 19956 | 1.0 | 19956/19976 | vor 0min | 🟢 aktiv |
 | Vonovia | 19955 | 1.0 | 19955/19976 | vor 0min | 🟢 aktiv |
-| Maier Immobilien | 19672 | 1.0 | 19672/19976 | vor 14min | 🟢 aktiv |
+| Maier Immobilien | 19673 | 1.0 | 19673/19976 | vor 0min | 🟢 aktiv |
 | Dawonia | 18749 | 0.9 | 18749/19976 | vor 0min | 🟢 aktiv |
 | Immobilien Schneider | 17616 | 0.9 | 17616/19976 | vor 0min | 🟢 aktiv |
 | Immovision München | 16759 | 0.8 | 16759/19976 | vor 0min | 🟢 aktiv |
@@ -64,7 +64,7 @@ _Letzte Run-Zusammenfassung: 464 scraped, 0 matches, 0 sent_
 | Isar Wohnbaugenossenschaft (IWG) | 11548 | 0.9 | 11548/12664 | vor 9d | 🟡 inaktiv (lange leer) |
 | Egger Immobilien | 8452 | 0.4 | 8452/19976 | vor 113d | 🟡 inaktiv (lange leer) |
 | Immobilie1 | 5144 | 0.3 | 5144/19976 | vor 60d | 🟡 inaktiv (lange leer) |
-| Email Inbox | 2607 | 0.1 | 2069/19976 | vor 44min | 🟢 aktiv |
+| Email Inbox | 2607 | 0.1 | 2069/19976 | vor 46min | 🟢 aktiv |
 | Schmid Stefan Hausverwaltung | 2502 | 0.1 | 1735/19976 | vor 0min | 🟢 aktiv |
 | EBM München | 1717 | 0.1 | 1710/19976 | vor 1d | 🟡 inaktiv (lange leer) |
 | HARPUT | 858 | 0.0 | 143/19976 | vor 0min | 🟢 aktiv |
