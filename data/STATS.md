@@ -1,6 +1,6 @@
 # Adapter-Statistik
 
-_Auto-generiert. Letzter Run: 2026-12-06T22:45:28+00:00_  
+_Auto-generiert. Letzter Run: 2026-12-06T22:48:01+00:00_  
 _Total Runs: 20192_  
 _Letzte Run-Zusammenfassung: 463 scraped, 0 matches, 0 sent_
 
@@ -65,7 +65,7 @@ _Letzte Run-Zusammenfassung: 463 scraped, 0 matches, 0 sent_
 | Egger Immobilien | 8452 | 0.4 | 8452/20192 | vor 115d | 🟡 inaktiv (lange leer) |
 | Immobilie1 | 5144 | 0.3 | 5144/20192 | vor 62d | 🟡 inaktiv (lange leer) |
 | Schmid Stefan Hausverwaltung | 2717 | 0.1 | 1950/20192 | vor 0min | 🟢 aktiv |
-| Email Inbox | 2635 | 0.1 | 2092/20192 | vor 2h | 🟢 aktiv |
+| Email Inbox | 2635 | 0.1 | 2092/20192 | vor 3h | 🟢 aktiv |
 | HARPUT | 2148 | 0.1 | 358/20192 | vor 0min | 🟢 aktiv |
 | EBM München | 1717 | 0.1 | 1710/20192 | vor 3d | 🟡 inaktiv (lange leer) |
 | Friedl Maier Immobilien | 708 | 0.0 | 708/20192 | vor 0min | 🟢 aktiv |
