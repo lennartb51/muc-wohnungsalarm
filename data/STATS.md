@@ -1,8 +1,8 @@
 # Adapter-Statistik
 
-_Auto-generiert. Letzter Run: 2026-12-17T10:33:08+00:00_  
+_Auto-generiert. Letzter Run: 2026-12-17T10:35:40+00:00_  
 _Total Runs: 21215_  
-_Letzte Run-Zusammenfassung: 501 scraped, 0 matches, 0 sent_
+_Letzte Run-Zusammenfassung: 500 scraped, 0 matches, 0 sent_
 
 ## Adapter-Übersicht
 
@@ -47,7 +47,7 @@ _Letzte Run-Zusammenfassung: 501 scraped, 0 matches, 0 sent_
 | KSWM | 62227 | 2.9 | 20095/21215 | vor 0min | 🟢 aktiv |
 | Alsaol | 51669 | 2.4 | 21201/21215 | vor 0min | 🟢 aktiv |
 | Kleinanzeigen | 51249 | 2.4 | 10592/21215 | vor 107d | 🟡 inaktiv (lange leer) |
-| Scheel Immobilien | 50861 | 2.4 | 20992/21215 | vor 0min | 🟢 aktiv |
+| Scheel Immobilien | 50860 | 2.4 | 20992/21215 | vor 0min | 🟢 aktiv |
 | HI Wohnbau | 46198 | 2.2 | 21202/21215 | vor 0min | 🟢 aktiv |
 | Rogers Immobilien | 41210 | 1.9 | 20216/21215 | vor 7d | 🟡 inaktiv (lange leer) |
 | KLN Immobilien | 36531 | 1.7 | 18815/21215 | vor 0min | 🟢 aktiv |
