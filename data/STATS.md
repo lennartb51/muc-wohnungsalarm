@@ -1,8 +1,8 @@
 # Adapter-Statistik
 
-_Auto-generiert. Letzter Run: 2026-12-17T03:33:28+00:00_  
+_Auto-generiert. Letzter Run: 2026-12-17T03:35:59+00:00_  
 _Total Runs: 21187_  
-_Letzte Run-Zusammenfassung: 489 scraped, 0 matches, 0 sent_
+_Letzte Run-Zusammenfassung: 502 scraped, 0 matches, 0 sent_
 
 ## Adapter-Übersicht
 
@@ -43,7 +43,7 @@ _Letzte Run-Zusammenfassung: 489 scraped, 0 matches, 0 sent_
 | VS Immobilienservice | 75590 | 3.6 | 21181/21187 | vor 0min | 🟢 aktiv |
 | Rohrer Firmengruppe | 68050 | 3.2 | 21058/21187 | vor 0min | 🟢 aktiv |
 | GVG Net | 67210 | 3.2 | 21143/21187 | vor 0min | 🟢 aktiv |
-| LPE Immobilien | 65152 | 3.1 | 18734/21187 | vor 30min | 🟢 aktiv |
+| LPE Immobilien | 65155 | 3.1 | 18735/21187 | vor 0min | 🟢 aktiv |
 | KSWM | 62117 | 2.9 | 20067/21187 | vor 0min | 🟢 aktiv |
 | Alsaol | 51641 | 2.4 | 21173/21187 | vor 0min | 🟢 aktiv |
 | Kleinanzeigen | 51249 | 2.4 | 10592/21187 | vor 106d | 🟡 inaktiv (lange leer) |
@@ -64,13 +64,13 @@ _Letzte Run-Zusammenfassung: 489 scraped, 0 matches, 0 sent_
 | Isar Wohnbaugenossenschaft (IWG) | 11548 | 0.8 | 11548/13875 | vor 21d | 🟡 inaktiv (lange leer) |
 | Egger Immobilien | 8452 | 0.4 | 8452/21187 | vor 125d | 🟡 inaktiv (lange leer) |
 | HARPUT | 7129 | 0.3 | 1341/21187 | vor 0min | 🟢 aktiv |
-| Finestep Immobilien | 5340 | 0.3 | 608/21187 | vor 30min | 🟢 aktiv |
+| Finestep Immobilien | 5349 | 0.3 | 609/21187 | vor 0min | 🟢 aktiv |
 | Immobilie1 | 5144 | 0.2 | 5144/21187 | vor 72d | 🟡 inaktiv (lange leer) |
 | Schmid Stefan Hausverwaltung | 3691 | 0.2 | 2924/21187 | vor 0min | 🟢 aktiv |
 | Email Inbox | 2932 | 0.1 | 2231/21187 | vor 8h | 🟢 aktiv |
 | EBM München | 1746 | 0.1 | 1739/21187 | vor 2d | 🟡 inaktiv (lange leer) |
 | Riedl Hausverwaltung | 1008 | 0.0 | 337/21187 | vor 0min | 🟢 aktiv |
-| Friedl Maier Immobilien | 991 | 0.0 | 991/21187 | vor 30min | 🟢 aktiv |
+| Friedl Maier Immobilien | 992 | 0.0 | 992/21187 | vor 0min | 🟢 aktiv |
 | Immowelt | 64 | 0.0 | 2/21187 | vor 155d | 🟡 inaktiv (lange leer) |
 | Drescher Immobilien | 20 | 10.0 | 2/2 | vor 210d | 🟢 aktiv |
 | Munich Property | 10 | 5.0 | 2/2 | vor 210d | 🟢 aktiv |
