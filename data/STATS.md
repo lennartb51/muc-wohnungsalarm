@@ -1,8 +1,8 @@
 # Adapter-Statistik
 
-_Auto-generiert. Letzter Run: 2026-12-18T17:47:35+00:00_  
+_Auto-generiert. Letzter Run: 2026-12-18T17:50:47+00:00_  
 _Total Runs: 21344_  
-_Letzte Run-Zusammenfassung: 488 scraped, 1 matches, 1 sent_
+_Letzte Run-Zusammenfassung: 475 scraped, 1 matches, 1 sent_
 
 ## Adapter-Übersicht
 
@@ -31,7 +31,7 @@ _Letzte Run-Zusammenfassung: 488 scraped, 1 matches, 1 sent_
 | Ab ins Zuhause | 155545 | 7.3 | 19471/21344 | vor 0min | 🟢 aktiv |
 | Hegerich Immobilien | 149071 | 7.0 | 21309/21344 | vor 0min | 🟢 aktiv |
 | Franziskanerhof | 128971 | 6.0 | 21320/21344 | vor 0min | 🟢 aktiv |
-| EP Immobilien | 120535 | 5.6 | 21035/21344 | vor 0min | 🟢 aktiv |
+| EP Immobilien | 120527 | 5.6 | 21034/21344 | vor 17min | 🟢 aktiv |
 | Rosenberger Immobilien | 120339 | 5.6 | 21237/21344 | vor 0min | 🟢 aktiv |
 | Chalet Immobilien | 117993 | 5.5 | 21324/21344 | vor 0min | 🟢 aktiv |
 | Sedlmayr AG | 116674 | 5.5 | 20762/21344 | vor 0min | 🟢 aktiv |
@@ -43,7 +43,7 @@ _Letzte Run-Zusammenfassung: 488 scraped, 1 matches, 1 sent_
 | VS Immobilienservice | 76061 | 3.6 | 21338/21344 | vor 0min | 🟢 aktiv |
 | Rohrer Firmengruppe | 70855 | 3.3 | 21215/21344 | vor 0min | 🟢 aktiv |
 | GVG Net | 67838 | 3.2 | 21300/21344 | vor 0min | 🟢 aktiv |
-| LPE Immobilien | 65512 | 3.1 | 18854/21344 | vor 0min | 🟢 aktiv |
+| LPE Immobilien | 65509 | 3.1 | 18853/21344 | vor 17min | 🟢 aktiv |
 | KSWM | 62604 | 2.9 | 20224/21344 | vor 0min | 🟢 aktiv |
 | Alsaol | 51798 | 2.4 | 21330/21344 | vor 0min | 🟢 aktiv |
 | Kleinanzeigen | 51249 | 2.4 | 10592/21344 | vor 108d | 🟡 inaktiv (lange leer) |
@@ -67,7 +67,7 @@ _Letzte Run-Zusammenfassung: 488 scraped, 1 matches, 1 sent_
 | Finestep Immobilien | 6465 | 0.3 | 733/21344 | vor 0min | 🟢 aktiv |
 | Immobilie1 | 5144 | 0.2 | 5144/21344 | vor 74d | 🟡 inaktiv (lange leer) |
 | Schmid Stefan Hausverwaltung | 3836 | 0.2 | 3069/21344 | vor 0min | 🟢 aktiv |
-| Email Inbox | 2957 | 0.1 | 2245/21344 | vor 0min | 🟢 aktiv |
+| Email Inbox | 2955 | 0.1 | 2244/21344 | vor 3h | 🟢 aktiv |
 | EBM München | 1746 | 0.1 | 1739/21344 | vor 4d | 🟡 inaktiv (lange leer) |
 | Riedl Hausverwaltung | 1479 | 0.1 | 494/21344 | vor 0min | 🟢 aktiv |
 | Friedl Maier Immobilien | 1116 | 0.1 | 1116/21344 | vor 0min | 🟢 aktiv |
