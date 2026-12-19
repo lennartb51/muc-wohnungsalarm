@@ -1,8 +1,8 @@
 # Adapter-Statistik
 
-_Auto-generiert. Letzter Run: 2026-12-19T20:32:27+00:00_  
+_Auto-generiert. Letzter Run: 2026-12-19T20:35:37+00:00_  
 _Total Runs: 21451_  
-_Letzte Run-Zusammenfassung: 496 scraped, 0 matches, 0 sent_
+_Letzte Run-Zusammenfassung: 474 scraped, 0 matches, 0 sent_
 
 ## Adapter-Übersicht
 
@@ -12,7 +12,7 @@ _Letzte Run-Zusammenfassung: 496 scraped, 0 matches, 0 sent_
 | KPC Immobilien | 704075 | 35.4 | 19870/19884 | vor 0min | 🟢 aktiv |
 | Immobilien Schlamp | 656382 | 30.6 | 21313/21451 | vor 0min | 🟢 aktiv |
 | Citigrund | 596772 | 81.6 | 7151/7312 | vor 140d | 🟢 aktiv |
-| WSB Bayern | 584132 | 27.2 | 20709/21451 | vor 0min | 🟢 aktiv |
+| WSB Bayern | 584117 | 27.2 | 20708/21451 | vor 17min | 🟢 aktiv |
 | Pandion Service | 583180 | 27.2 | 21445/21451 | vor 0min | 🟢 aktiv |
 | ohne-makler.net | 514651 | 24.0 | 21444/21451 | vor 0min | 🟢 aktiv |
 | Nuroa | 481687 | 22.5 | 21315/21451 | vor 0min | 🟢 aktiv |
@@ -39,14 +39,14 @@ _Letzte Run-Zusammenfassung: 496 scraped, 0 matches, 0 sent_
 | Norbert Marte Immobilien | 107153 | 5.0 | 11814/21451 | vor 0min | 🟢 aktiv |
 | ImmoSmart | 106921 | 5.0 | 19500/21451 | vor 2d | 🟡 inaktiv (lange leer) |
 | Pienzenauer Immobilien | 94625 | 4.4 | 17038/21449 | vor 0min | 🟢 aktiv |
-| DIBAG | 84028 | 3.9 | 21007/21451 | vor 0min | 🟢 aktiv |
+| DIBAG | 84024 | 3.9 | 21006/21451 | vor 17min | 🟢 aktiv |
 | VS Immobilienservice | 76382 | 3.6 | 21445/21451 | vor 0min | 🟢 aktiv |
 | Rohrer Firmengruppe | 72781 | 3.4 | 21322/21451 | vor 0min | 🟢 aktiv |
 | GVG Net | 68266 | 3.2 | 21407/21451 | vor 0min | 🟢 aktiv |
 | LPE Immobilien | 65764 | 3.1 | 18938/21451 | vor 0min | 🟢 aktiv |
 | KSWM | 62921 | 2.9 | 20331/21451 | vor 0min | 🟢 aktiv |
 | Alsaol | 51905 | 2.4 | 21437/21451 | vor 0min | 🟢 aktiv |
-| Scheel Immobilien | 51469 | 2.4 | 21227/21451 | vor 0min | 🟢 aktiv |
+| Scheel Immobilien | 51470 | 2.4 | 21227/21451 | vor 0min | 🟢 aktiv |
 | Kleinanzeigen | 51249 | 2.4 | 10592/21451 | vor 109d | 🟡 inaktiv (lange leer) |
 | HI Wohnbau | 47378 | 2.2 | 21438/21451 | vor 0min | 🟢 aktiv |
 | Rogers Immobilien | 41210 | 1.9 | 20216/21451 | vor 10d | 🟡 inaktiv (lange leer) |
@@ -55,19 +55,19 @@ _Letzte Run-Zusammenfassung: 496 scraped, 0 matches, 0 sent_
 | Eichler Immobilien | 26754 | 1.2 | 12683/21451 | vor 75d | 🟡 inaktiv (lange leer) |
 | DAHLER München | 21429 | 1.0 | 21429/21451 | vor 0min | 🟢 aktiv |
 | Vonovia | 21428 | 1.0 | 21428/21451 | vor 0min | 🟢 aktiv |
-| Maier Immobilien | 21134 | 1.0 | 21134/21451 | vor 0min | 🟢 aktiv |
+| Maier Immobilien | 21133 | 1.0 | 21133/21451 | vor 17min | 🟢 aktiv |
 | Dawonia | 20224 | 0.9 | 20224/21451 | vor 0min | 🟢 aktiv |
 | Immobilien Schneider | 19076 | 0.9 | 19076/21451 | vor 0min | 🟢 aktiv |
 | Immovision München | 16957 | 0.8 | 16957/21451 | vor 13d | 🟡 inaktiv (lange leer) |
 | Lehmann Hueber | 15941 | 0.7 | 6060/21451 | vor 152d | 🟡 inaktiv (lange leer) |
-| Wagnis | 11857 | 0.6 | 11857/21451 | vor 0min | 🟢 aktiv |
+| Wagnis | 11856 | 0.6 | 11856/21451 | vor 17min | 🟢 aktiv |
 | Isar Wohnbaugenossenschaft (IWG) | 11548 | 0.8 | 11548/14139 | vor 24d | 🟡 inaktiv (lange leer) |
 | Egger Immobilien | 8452 | 0.4 | 8452/21451 | vor 128d | 🟡 inaktiv (lange leer) |
 | HARPUT | 8444 | 0.4 | 1604/21451 | vor 0min | 🟢 aktiv |
 | Finestep Immobilien | 7230 | 0.3 | 818/21451 | vor 0min | 🟢 aktiv |
 | Immobilie1 | 5144 | 0.2 | 5144/21451 | vor 75d | 🟡 inaktiv (lange leer) |
 | Schmid Stefan Hausverwaltung | 3939 | 0.2 | 3172/21451 | vor 0min | 🟢 aktiv |
-| Email Inbox | 2969 | 0.1 | 2252/21451 | vor 0min | 🟢 aktiv |
+| Email Inbox | 2967 | 0.1 | 2251/21451 | vor 17min | 🟢 aktiv |
 | Riedl Hausverwaltung | 1800 | 0.1 | 601/21451 | vor 0min | 🟢 aktiv |
 | EBM München | 1746 | 0.1 | 1739/21451 | vor 5d | 🟡 inaktiv (lange leer) |
 | Friedl Maier Immobilien | 1201 | 0.1 | 1201/21451 | vor 0min | 🟢 aktiv |
