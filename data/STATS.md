@@ -1,14 +1,14 @@
 # Adapter-Statistik
 
-_Auto-generiert. Letzter Run: 2026-12-19T01:03:19+00:00_  
+_Auto-generiert. Letzter Run: 2026-12-19T01:05:59+00:00_  
 _Total Runs: 21373_  
-_Letzte Run-Zusammenfassung: 482 scraped, 0 matches, 0 sent_
+_Letzte Run-Zusammenfassung: 484 scraped, 0 matches, 0 sent_
 
 ## Adapter-Übersicht
 
 | Adapter | Scraped (Σ) | Avg/Run | Runs aktiv | Letzte Aktivität | Status |
 |---|---:|---:|---|---|---|
-| Park Avenue Immobilien | 813639 | 38.1 | 21089/21373 | vor 29min | 🟢 aktiv |
+| Park Avenue Immobilien | 813642 | 38.1 | 21090/21373 | vor 0min | 🟢 aktiv |
 | KPC Immobilien | 700877 | 35.4 | 19792/19806 | vor 0min | 🟢 aktiv |
 | Immobilien Schlamp | 653846 | 30.6 | 21236/21373 | vor 0min | 🟢 aktiv |
 | Citigrund | 596772 | 81.6 | 7151/7312 | vor 139d | 🟢 aktiv |
@@ -46,7 +46,7 @@ _Letzte Run-Zusammenfassung: 482 scraped, 0 matches, 0 sent_
 | LPE Immobilien | 65581 | 3.1 | 18877/21373 | vor 0min | 🟢 aktiv |
 | KSWM | 62689 | 2.9 | 20253/21373 | vor 0min | 🟢 aktiv |
 | Alsaol | 51827 | 2.4 | 21359/21373 | vor 0min | 🟢 aktiv |
-| Scheel Immobilien | 51294 | 2.4 | 21149/21373 | vor 0min | 🟢 aktiv |
+| Scheel Immobilien | 51293 | 2.4 | 21149/21373 | vor 0min | 🟢 aktiv |
 | Kleinanzeigen | 51249 | 2.4 | 10592/21373 | vor 108d | 🟡 inaktiv (lange leer) |
 | HI Wohnbau | 46988 | 2.2 | 21360/21373 | vor 0min | 🟢 aktiv |
 | Rogers Immobilien | 41210 | 1.9 | 20216/21373 | vor 9d | 🟡 inaktiv (lange leer) |
