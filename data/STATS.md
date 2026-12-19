@@ -1,8 +1,8 @@
 # Adapter-Statistik
 
-_Auto-generiert. Letzter Run: 2026-12-19T17:31:33+00:00_  
+_Auto-generiert. Letzter Run: 2026-12-19T17:34:06+00:00_  
 _Total Runs: 21439_  
-_Letzte Run-Zusammenfassung: 458 scraped, 0 matches, 0 sent_
+_Letzte Run-Zusammenfassung: 472 scraped, 0 matches, 0 sent_
 
 ## Adapter-Übersicht
 
@@ -22,19 +22,19 @@ _Letzte Run-Zusammenfassung: 458 scraped, 0 matches, 0 sent_
 | FAZ Immobilien | 407740 | 19.0 | 21409/21439 | vor 0min | 🟢 aktiv |
 | WG-Gesucht | 397936 | 18.6 | 14314/21439 | vor 65d | 🟡 inaktiv (lange leer) |
 | BVK Immobilien | 388116 | 27.5 | 14102/14127 | vor 0min | 🟢 aktiv |
-| Engel & Völkers | 346073 | 16.1 | 21250/21439 | vor 0min | 🟢 aktiv |
+| Engel & Völkers | 346064 | 16.1 | 21249/21439 | vor 16min | 🟢 aktiv |
 | Heimhuber Immobilien | 237728 | 11.1 | 21405/21439 | vor 0min | 🟢 aktiv |
 | Wegener Immobilien | 235810 | 11.0 | 21438/21439 | vor 0min | 🟢 aktiv |
-| Wohnreferat München | 222564 | 10.4 | 20876/21439 | vor 13min | 🟢 aktiv |
+| Wohnreferat München | 222572 | 10.4 | 20877/21439 | vor 0min | 🟢 aktiv |
 | Idowa Altstadt-Lehel | 220205 | 10.3 | 21405/21439 | vor 0min | 🟢 aktiv |
 | Immo-Hyp | 189212 | 8.8 | 21393/21439 | vor 0min | 🟢 aktiv |
 | Ab ins Zuhause | 156289 | 7.3 | 19564/21439 | vor 0min | 🟢 aktiv |
 | Hegerich Immobilien | 149736 | 7.0 | 21404/21439 | vor 0min | 🟢 aktiv |
 | Franziskanerhof | 129636 | 6.0 | 21415/21439 | vor 0min | 🟢 aktiv |
-| EP Immobilien | 121167 | 5.7 | 21111/21439 | vor 13min | 🟢 aktiv |
+| EP Immobilien | 121176 | 5.7 | 21112/21439 | vor 0min | 🟢 aktiv |
 | Rosenberger Immobilien | 121028 | 5.6 | 21332/21439 | vor 0min | 🟢 aktiv |
 | Chalet Immobilien | 118468 | 5.5 | 21419/21439 | vor 0min | 🟢 aktiv |
-| Sedlmayr AG | 117430 | 5.5 | 20846/21439 | vor 13min | 🟢 aktiv |
+| Sedlmayr AG | 117439 | 5.5 | 20847/21439 | vor 0min | 🟢 aktiv |
 | Immler Martin Hausverwaltung | 116974 | 5.5 | 21439/21439 | vor 0min | 🟢 aktiv |
 | Norbert Marte Immobilien | 107045 | 5.0 | 11802/21439 | vor 0min | 🟢 aktiv |
 | ImmoSmart | 106921 | 5.0 | 19500/21439 | vor 2d | 🟡 inaktiv (lange leer) |
@@ -43,7 +43,7 @@ _Letzte Run-Zusammenfassung: 458 scraped, 0 matches, 0 sent_
 | VS Immobilienservice | 76346 | 3.6 | 21433/21439 | vor 0min | 🟢 aktiv |
 | Rohrer Firmengruppe | 72565 | 3.4 | 21310/21439 | vor 0min | 🟢 aktiv |
 | GVG Net | 68218 | 3.2 | 21395/21439 | vor 0min | 🟢 aktiv |
-| LPE Immobilien | 65746 | 3.1 | 18932/21439 | vor 0min | 🟢 aktiv |
+| LPE Immobilien | 65743 | 3.1 | 18931/21439 | vor 16min | 🟢 aktiv |
 | KSWM | 62885 | 2.9 | 20319/21439 | vor 0min | 🟢 aktiv |
 | Alsaol | 51893 | 2.4 | 21425/21439 | vor 0min | 🟢 aktiv |
 | Scheel Immobilien | 51440 | 2.4 | 21215/21439 | vor 0min | 🟢 aktiv |
@@ -64,13 +64,13 @@ _Letzte Run-Zusammenfassung: 458 scraped, 0 matches, 0 sent_
 | Isar Wohnbaugenossenschaft (IWG) | 11548 | 0.8 | 11548/14127 | vor 24d | 🟡 inaktiv (lange leer) |
 | Egger Immobilien | 8452 | 0.4 | 8452/21439 | vor 128d | 🟡 inaktiv (lange leer) |
 | HARPUT | 8384 | 0.4 | 1592/21439 | vor 0min | 🟢 aktiv |
-| Finestep Immobilien | 7158 | 0.3 | 810/21439 | vor 13min | 🟢 aktiv |
+| Finestep Immobilien | 7158 | 0.3 | 810/21439 | vor 16min | 🟢 aktiv |
 | Immobilie1 | 5144 | 0.2 | 5144/21439 | vor 75d | 🟡 inaktiv (lange leer) |
 | Schmid Stefan Hausverwaltung | 3927 | 0.2 | 3160/21439 | vor 0min | 🟢 aktiv |
-| Email Inbox | 2966 | 0.1 | 2250/21439 | vor 58min | 🟢 aktiv |
+| Email Inbox | 2966 | 0.1 | 2250/21439 | vor 1h | 🟢 aktiv |
 | Riedl Hausverwaltung | 1764 | 0.1 | 589/21439 | vor 0min | 🟢 aktiv |
 | EBM München | 1746 | 0.1 | 1739/21439 | vor 5d | 🟡 inaktiv (lange leer) |
-| Friedl Maier Immobilien | 1193 | 0.1 | 1193/21439 | vor 13min | 🟢 aktiv |
+| Friedl Maier Immobilien | 1193 | 0.1 | 1193/21439 | vor 16min | 🟢 aktiv |
 | Immowelt | 64 | 0.0 | 2/21439 | vor 157d | 🟡 inaktiv (lange leer) |
 | Drescher Immobilien | 20 | 10.0 | 2/2 | vor 213d | 🟢 aktiv |
 | Munich Property | 10 | 5.0 | 2/2 | vor 213d | 🟢 aktiv |
