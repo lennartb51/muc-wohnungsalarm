@@ -1,8 +1,8 @@
 # Adapter-Statistik
 
-_Auto-generiert. Letzter Run: 2026-12-19T23:32:17+00:00_  
+_Auto-generiert. Letzter Run: 2026-12-19T23:35:08+00:00_  
 _Total Runs: 21463_  
-_Letzte Run-Zusammenfassung: 494 scraped, 0 matches, 0 sent_
+_Letzte Run-Zusammenfassung: 484 scraped, 0 matches, 0 sent_
 
 ## Adapter-Übersicht
 
@@ -32,7 +32,7 @@ _Letzte Run-Zusammenfassung: 494 scraped, 0 matches, 0 sent_
 | Hegerich Immobilien | 149904 | 7.0 | 21428/21463 | vor 0min | 🟢 aktiv |
 | Franziskanerhof | 129804 | 6.0 | 21439/21463 | vor 0min | 🟢 aktiv |
 | EP Immobilien | 121347 | 5.7 | 21131/21463 | vor 0min | 🟢 aktiv |
-| Rosenberger Immobilien | 121220 | 5.6 | 21356/21463 | vor 0min | 🟢 aktiv |
+| Rosenberger Immobilien | 121212 | 5.6 | 21355/21463 | vor 17min | 🟢 aktiv |
 | Chalet Immobilien | 118588 | 5.5 | 21443/21463 | vor 0min | 🟢 aktiv |
 | Sedlmayr AG | 117628 | 5.5 | 20868/21463 | vor 0min | 🟢 aktiv |
 | Immler Martin Hausverwaltung | 117070 | 5.5 | 21463/21463 | vor 0min | 🟢 aktiv |
@@ -43,10 +43,10 @@ _Letzte Run-Zusammenfassung: 494 scraped, 0 matches, 0 sent_
 | VS Immobilienservice | 76418 | 3.6 | 21457/21463 | vor 0min | 🟢 aktiv |
 | Rohrer Firmengruppe | 72997 | 3.4 | 21334/21463 | vor 0min | 🟢 aktiv |
 | GVG Net | 68314 | 3.2 | 21419/21463 | vor 0min | 🟢 aktiv |
-| LPE Immobilien | 65791 | 3.1 | 18947/21463 | vor 0min | 🟢 aktiv |
+| LPE Immobilien | 65788 | 3.1 | 18946/21463 | vor 17min | 🟢 aktiv |
 | KSWM | 62957 | 2.9 | 20343/21463 | vor 0min | 🟢 aktiv |
 | Alsaol | 51917 | 2.4 | 21449/21463 | vor 0min | 🟢 aktiv |
-| Scheel Immobilien | 51501 | 2.4 | 21239/21463 | vor 0min | 🟢 aktiv |
+| Scheel Immobilien | 51502 | 2.4 | 21239/21463 | vor 0min | 🟢 aktiv |
 | Kleinanzeigen | 51249 | 2.4 | 10592/21463 | vor 109d | 🟡 inaktiv (lange leer) |
 | HI Wohnbau | 47438 | 2.2 | 21450/21463 | vor 0min | 🟢 aktiv |
 | Rogers Immobilien | 41210 | 1.9 | 20216/21463 | vor 10d | 🟡 inaktiv (lange leer) |
@@ -67,7 +67,7 @@ _Letzte Run-Zusammenfassung: 494 scraped, 0 matches, 0 sent_
 | Finestep Immobilien | 7311 | 0.3 | 827/21463 | vor 0min | 🟢 aktiv |
 | Immobilie1 | 5144 | 0.2 | 5144/21463 | vor 75d | 🟡 inaktiv (lange leer) |
 | Schmid Stefan Hausverwaltung | 3951 | 0.2 | 3184/21463 | vor 0min | 🟢 aktiv |
-| Email Inbox | 2969 | 0.1 | 2252/21463 | vor 59min | 🟢 aktiv |
+| Email Inbox | 2969 | 0.1 | 2252/21463 | vor 1h | 🟢 aktiv |
 | Riedl Hausverwaltung | 1836 | 0.1 | 613/21463 | vor 0min | 🟢 aktiv |
 | EBM München | 1746 | 0.1 | 1739/21463 | vor 5d | 🟡 inaktiv (lange leer) |
 | Friedl Maier Immobilien | 1210 | 0.1 | 1210/21463 | vor 0min | 🟢 aktiv |
