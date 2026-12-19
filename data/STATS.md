@@ -1,8 +1,8 @@
 # Adapter-Statistik
 
-_Auto-generiert. Letzter Run: 2026-12-19T06:31:04+00:00_  
+_Auto-generiert. Letzter Run: 2026-12-19T06:34:05+00:00_  
 _Total Runs: 21395_  
-_Letzte Run-Zusammenfassung: 439 scraped, 0 matches, 0 sent_
+_Letzte Run-Zusammenfassung: 451 scraped, 0 matches, 0 sent_
 
 ## Adapter-Übersicht
 
@@ -18,23 +18,23 @@ _Letzte Run-Zusammenfassung: 439 scraped, 0 matches, 0 sent_
 | Nuroa | 480287 | 22.4 | 21259/21395 | vor 0min | 🟢 aktiv |
 | Immobilo | 443322 | 20.7 | 21365/21395 | vor 0min | 🟢 aktiv |
 | SZ Immobilien | 437819 | 20.5 | 21372/21395 | vor 0min | 🟢 aktiv |
-| Idowa | 427915 | 20.0 | 21367/21395 | vor 0min | 🟢 aktiv |
-| FAZ Immobilien | 406859 | 19.0 | 21365/21395 | vor 0min | 🟢 aktiv |
+| Idowa | 427916 | 20.0 | 21367/21395 | vor 0min | 🟢 aktiv |
+| FAZ Immobilien | 406860 | 19.0 | 21365/21395 | vor 0min | 🟢 aktiv |
 | WG-Gesucht | 397936 | 18.6 | 14314/21395 | vor 64d | 🟡 inaktiv (lange leer) |
 | BVK Immobilien | 386224 | 27.4 | 14058/14083 | vor 0min | 🟢 aktiv |
-| Engel & Völkers | 345668 | 16.2 | 21205/21395 | vor 13min | 🟢 aktiv |
+| Engel & Völkers | 345677 | 16.2 | 21206/21395 | vor 0min | 🟢 aktiv |
 | Heimhuber Immobilien | 237298 | 11.1 | 21362/21395 | vor 0min | 🟢 aktiv |
 | Wegener Immobilien | 235326 | 11.0 | 21394/21395 | vor 0min | 🟢 aktiv |
-| Wohnreferat München | 222260 | 10.4 | 20838/21395 | vor 13min | 🟢 aktiv |
+| Wohnreferat München | 222260 | 10.4 | 20838/21395 | vor 16min | 🟢 aktiv |
 | Idowa Altstadt-Lehel | 219941 | 10.3 | 21361/21395 | vor 0min | 🟢 aktiv |
 | Immo-Hyp | 188728 | 8.8 | 21349/21395 | vor 0min | 🟢 aktiv |
 | Ab ins Zuhause | 155945 | 7.3 | 19521/21395 | vor 0min | 🟢 aktiv |
 | Hegerich Immobilien | 149428 | 7.0 | 21360/21395 | vor 0min | 🟢 aktiv |
 | Franziskanerhof | 129328 | 6.0 | 21371/21395 | vor 0min | 🟢 aktiv |
-| EP Immobilien | 120839 | 5.6 | 21073/21395 | vor 13min | 🟢 aktiv |
+| EP Immobilien | 120839 | 5.6 | 21073/21395 | vor 16min | 🟢 aktiv |
 | Rosenberger Immobilien | 120696 | 5.6 | 21288/21395 | vor 0min | 🟢 aktiv |
 | Chalet Immobilien | 118248 | 5.5 | 21375/21395 | vor 0min | 🟢 aktiv |
-| Sedlmayr AG | 117097 | 5.5 | 20809/21395 | vor 13min | 🟢 aktiv |
+| Sedlmayr AG | 117097 | 5.5 | 20809/21395 | vor 16min | 🟢 aktiv |
 | Immler Martin Hausverwaltung | 116798 | 5.5 | 21395/21395 | vor 0min | 🟢 aktiv |
 | ImmoSmart | 106921 | 5.0 | 19500/21395 | vor 1d | 🟡 inaktiv (lange leer) |
 | Norbert Marte Immobilien | 106649 | 5.0 | 11758/21395 | vor 0min | 🟢 aktiv |
@@ -43,7 +43,7 @@ _Letzte Run-Zusammenfassung: 439 scraped, 0 matches, 0 sent_
 | VS Immobilienservice | 76214 | 3.6 | 21389/21395 | vor 0min | 🟢 aktiv |
 | Rohrer Firmengruppe | 71773 | 3.4 | 21266/21395 | vor 0min | 🟢 aktiv |
 | GVG Net | 68042 | 3.2 | 21351/21395 | vor 0min | 🟢 aktiv |
-| LPE Immobilien | 65626 | 3.1 | 18892/21395 | vor 13min | 🟢 aktiv |
+| LPE Immobilien | 65626 | 3.1 | 18892/21395 | vor 16min | 🟢 aktiv |
 | KSWM | 62755 | 2.9 | 20275/21395 | vor 0min | 🟢 aktiv |
 | Alsaol | 51849 | 2.4 | 21381/21395 | vor 0min | 🟢 aktiv |
 | Scheel Immobilien | 51341 | 2.4 | 21171/21395 | vor 0min | 🟢 aktiv |
@@ -64,13 +64,13 @@ _Letzte Run-Zusammenfassung: 439 scraped, 0 matches, 0 sent_
 | Isar Wohnbaugenossenschaft (IWG) | 11548 | 0.8 | 11548/14083 | vor 23d | 🟡 inaktiv (lange leer) |
 | Egger Immobilien | 8452 | 0.4 | 8452/21395 | vor 127d | 🟡 inaktiv (lange leer) |
 | HARPUT | 8164 | 0.4 | 1548/21395 | vor 0min | 🟢 aktiv |
-| Finestep Immobilien | 6816 | 0.3 | 772/21395 | vor 13min | 🟢 aktiv |
+| Finestep Immobilien | 6816 | 0.3 | 772/21395 | vor 16min | 🟢 aktiv |
 | Immobilie1 | 5144 | 0.2 | 5144/21395 | vor 74d | 🟡 inaktiv (lange leer) |
-| Schmid Stefan Hausverwaltung | 3882 | 0.2 | 3115/21395 | vor 13min | 🟢 aktiv |
+| Schmid Stefan Hausverwaltung | 3883 | 0.2 | 3116/21395 | vor 0min | 🟢 aktiv |
 | Email Inbox | 2960 | 0.1 | 2247/21395 | vor 8h | 🟢 aktiv |
 | EBM München | 1746 | 0.1 | 1739/21395 | vor 4d | 🟡 inaktiv (lange leer) |
 | Riedl Hausverwaltung | 1632 | 0.1 | 545/21395 | vor 0min | 🟢 aktiv |
-| Friedl Maier Immobilien | 1155 | 0.1 | 1155/21395 | vor 13min | 🟢 aktiv |
+| Friedl Maier Immobilien | 1155 | 0.1 | 1155/21395 | vor 16min | 🟢 aktiv |
 | Immowelt | 64 | 0.0 | 2/21395 | vor 157d | 🟡 inaktiv (lange leer) |
 | Drescher Immobilien | 20 | 10.0 | 2/2 | vor 212d | 🟢 aktiv |
 | Munich Property | 10 | 5.0 | 2/2 | vor 212d | 🟢 aktiv |
