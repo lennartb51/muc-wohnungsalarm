@@ -1,8 +1,8 @@
 # Adapter-Statistik
 
-_Auto-generiert. Letzter Run: 2026-12-20T08:46:37+00:00_  
+_Auto-generiert. Letzter Run: 2026-12-20T08:49:00+00:00_  
 _Total Runs: 21501_  
-_Letzte Run-Zusammenfassung: 468 scraped, 0 matches, 0 sent_
+_Letzte Run-Zusammenfassung: 494 scraped, 0 matches, 0 sent_
 
 ## Adapter-Übersicht
 
@@ -25,16 +25,16 @@ _Letzte Run-Zusammenfassung: 468 scraped, 0 matches, 0 sent_
 | Engel & Völkers | 346595 | 16.1 | 21308/21501 | vor 0min | 🟢 aktiv |
 | Heimhuber Immobilien | 238348 | 11.1 | 21467/21501 | vor 0min | 🟢 aktiv |
 | Wegener Immobilien | 236492 | 11.0 | 21500/21501 | vor 0min | 🟢 aktiv |
-| Wohnreferat München | 223020 | 10.4 | 20933/21501 | vor 13min | 🟢 aktiv |
+| Wohnreferat München | 223028 | 10.4 | 20934/21501 | vor 0min | 🟢 aktiv |
 | Idowa Altstadt-Lehel | 220577 | 10.3 | 21467/21501 | vor 0min | 🟢 aktiv |
 | Immo-Hyp | 189894 | 8.8 | 21455/21501 | vor 0min | 🟢 aktiv |
 | Ab ins Zuhause | 156769 | 7.3 | 19624/21501 | vor 0min | 🟢 aktiv |
 | Hegerich Immobilien | 150170 | 7.0 | 21466/21501 | vor 0min | 🟢 aktiv |
 | Franziskanerhof | 130070 | 6.0 | 21477/21501 | vor 0min | 🟢 aktiv |
-| EP Immobilien | 121662 | 5.7 | 21166/21501 | vor 13min | 🟢 aktiv |
+| EP Immobilien | 121671 | 5.7 | 21167/21501 | vor 0min | 🟢 aktiv |
 | Rosenberger Immobilien | 121516 | 5.7 | 21393/21501 | vor 0min | 🟢 aktiv |
 | Chalet Immobilien | 118778 | 5.5 | 21481/21501 | vor 0min | 🟢 aktiv |
-| Sedlmayr AG | 117934 | 5.5 | 20902/21501 | vor 13min | 🟢 aktiv |
+| Sedlmayr AG | 117943 | 5.5 | 20903/21501 | vor 0min | 🟢 aktiv |
 | Immler Martin Hausverwaltung | 117222 | 5.5 | 21501/21501 | vor 0min | 🟢 aktiv |
 | Norbert Marte Immobilien | 107603 | 5.0 | 11864/21501 | vor 0min | 🟢 aktiv |
 | ImmoSmart | 106921 | 5.0 | 19500/21501 | vor 2d | 🟡 inaktiv (lange leer) |
