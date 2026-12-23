@@ -1,8 +1,8 @@
 # Adapter-Statistik
 
-_Auto-generiert. Letzter Run: 2026-12-23T20:48:07+00:00_  
+_Auto-generiert. Letzter Run: 2026-12-23T20:50:32+00:00_  
 _Total Runs: 21846_  
-_Letzte Run-Zusammenfassung: 482 scraped, 0 matches, 0 sent_
+_Letzte Run-Zusammenfassung: 491 scraped, 0 matches, 0 sent_
 
 ## Adapter-Übersicht
 
@@ -63,14 +63,14 @@ _Letzte Run-Zusammenfassung: 482 scraped, 0 matches, 0 sent_
 | Wagnis | 12249 | 0.6 | 12249/21846 | vor 0min | 🟢 aktiv |
 | Isar Wohnbaugenossenschaft (IWG) | 11548 | 0.8 | 11548/14534 | vor 28d | 🟡 inaktiv (lange leer) |
 | HARPUT | 10399 | 0.5 | 1995/21846 | vor 0min | 🟢 aktiv |
-| Finestep Immobilien | 9875 | 0.5 | 1132/21846 | vor 14min | 🟢 aktiv |
+| Finestep Immobilien | 9883 | 0.5 | 1133/21846 | vor 0min | 🟢 aktiv |
 | Egger Immobilien | 8452 | 0.4 | 8452/21846 | vor 132d | 🟡 inaktiv (lange leer) |
 | Immobilie1 | 5144 | 0.2 | 5144/21846 | vor 79d | 🟡 inaktiv (lange leer) |
 | Schmid Stefan Hausverwaltung | 4314 | 0.2 | 3547/21846 | vor 0min | 🟢 aktiv |
 | Email Inbox | 3033 | 0.1 | 2284/21846 | vor 2h | 🟢 aktiv |
 | Riedl Hausverwaltung | 2709 | 0.1 | 969/21846 | vor 0min | 🟢 aktiv |
 | EBM München | 1746 | 0.1 | 1739/21846 | vor 9d | 🟡 inaktiv (lange leer) |
-| Friedl Maier Immobilien | 1521 | 0.1 | 1521/21846 | vor 14min | 🟢 aktiv |
+| Friedl Maier Immobilien | 1522 | 0.1 | 1522/21846 | vor 0min | 🟢 aktiv |
 | Immowelt | 64 | 0.0 | 2/21846 | vor 161d | 🟡 inaktiv (lange leer) |
 | Drescher Immobilien | 20 | 10.0 | 2/2 | vor 217d | 🟢 aktiv |
 | Munich Property | 10 | 5.0 | 2/2 | vor 217d | 🟢 aktiv |
