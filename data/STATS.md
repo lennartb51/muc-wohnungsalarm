@@ -1,8 +1,8 @@
 # Adapter-Statistik
 
-_Auto-generiert. Letzter Run: 2026-12-25T07:46:50+00:00_  
+_Auto-generiert. Letzter Run: 2026-12-25T07:49:14+00:00_  
 _Total Runs: 21989_  
-_Letzte Run-Zusammenfassung: 490 scraped, 0 matches, 0 sent_
+_Letzte Run-Zusammenfassung: 492 scraped, 0 matches, 0 sent_
 
 ## Adapter-Übersicht
 
@@ -45,7 +45,7 @@ _Letzte Run-Zusammenfassung: 490 scraped, 0 matches, 0 sent_
 | GVG Net | 70418 | 3.2 | 21945/21989 | vor 0min | 🟢 aktiv |
 | LPE Immobilien | 66329 | 3.0 | 19231/21989 | vor 1d | 🟡 inaktiv (lange leer) |
 | KSWM | 65238 | 3.0 | 20866/21989 | vor 0min | 🟢 aktiv |
-| Scheel Immobilien | 52782 | 2.4 | 21765/21989 | vor 0min | 🟢 aktiv |
+| Scheel Immobilien | 52783 | 2.4 | 21765/21989 | vor 0min | 🟢 aktiv |
 | Alsaol | 52443 | 2.4 | 21975/21989 | vor 0min | 🟢 aktiv |
 | Kleinanzeigen | 51249 | 2.3 | 10592/21989 | vor 114d | 🟡 inaktiv (lange leer) |
 | HI Wohnbau | 50068 | 2.3 | 21976/21989 | vor 0min | 🟢 aktiv |
@@ -67,7 +67,7 @@ _Letzte Run-Zusammenfassung: 490 scraped, 0 matches, 0 sent_
 | Egger Immobilien | 8452 | 0.4 | 8452/21989 | vor 133d | 🟡 inaktiv (lange leer) |
 | Immobilie1 | 5144 | 0.2 | 5144/21989 | vor 80d | 🟡 inaktiv (lange leer) |
 | Schmid Stefan Hausverwaltung | 4450 | 0.2 | 3683/21989 | vor 0min | 🟢 aktiv |
-| Email Inbox | 3045 | 0.1 | 2291/21989 | vor 9h | 🟢 aktiv |
+| Email Inbox | 3046 | 0.1 | 2292/21989 | vor 0min | 🟢 aktiv |
 | Riedl Hausverwaltung | 2993 | 0.1 | 1111/21989 | vor 0min | 🟢 aktiv |
 | EBM München | 1746 | 0.1 | 1739/21989 | vor 10d | 🟡 inaktiv (lange leer) |
 | Friedl Maier Immobilien | 1638 | 0.1 | 1638/21989 | vor 0min | 🟢 aktiv |
