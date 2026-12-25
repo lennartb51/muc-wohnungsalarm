@@ -1,8 +1,8 @@
 # Adapter-Statistik
 
-_Auto-generiert. Letzter Run: 2026-12-25T15:33:37+00:00_  
+_Auto-generiert. Letzter Run: 2026-12-25T15:36:12+00:00_  
 _Total Runs: 22020_  
-_Letzte Run-Zusammenfassung: 460 scraped, 0 matches, 0 sent_
+_Letzte Run-Zusammenfassung: 491 scraped, 0 matches, 0 sent_
 
 ## Adapter-Übersicht
 
@@ -25,16 +25,16 @@ _Letzte Run-Zusammenfassung: 460 scraped, 0 matches, 0 sent_
 | Engel & Völkers | 351332 | 16.0 | 21811/22020 | vor 0min | 🟢 aktiv |
 | Heimhuber Immobilien | 243520 | 11.1 | 21985/22020 | vor 0min | 🟢 aktiv |
 | Wegener Immobilien | 242201 | 11.0 | 22019/22020 | vor 0min | 🟢 aktiv |
-| Wohnreferat München | 226460 | 10.3 | 21363/22020 | vor 45min | 🟢 aktiv |
+| Wohnreferat München | 226468 | 10.3 | 21364/22020 | vor 0min | 🟢 aktiv |
 | Idowa Altstadt-Lehel | 223553 | 10.2 | 21985/22020 | vor 0min | 🟢 aktiv |
 | Immo-Hyp | 195592 | 8.9 | 21973/22020 | vor 0min | 🟢 aktiv |
 | Ab ins Zuhause | 160777 | 7.3 | 20125/22020 | vor 0min | 🟢 aktiv |
 | Hegerich Immobilien | 153796 | 7.0 | 21984/22020 | vor 0min | 🟢 aktiv |
 | Franziskanerhof | 135509 | 6.2 | 21996/22020 | vor 0min | 🟢 aktiv |
-| EP Immobilien | 125550 | 5.7 | 21598/22020 | vor 45min | 🟢 aktiv |
+| EP Immobilien | 125559 | 5.7 | 21599/22020 | vor 0min | 🟢 aktiv |
 | Rosenberger Immobilien | 125318 | 5.7 | 21909/22020 | vor 0min | 🟢 aktiv |
 | Chalet Immobilien | 121373 | 5.5 | 22000/22020 | vor 0min | 🟢 aktiv |
-| Sedlmayr AG | 120684 | 5.5 | 21333/22020 | vor 45min | 🟢 aktiv |
+| Sedlmayr AG | 120688 | 5.5 | 21334/22020 | vor 0min | 🟢 aktiv |
 | Immler Martin Hausverwaltung | 119298 | 5.4 | 22020/22020 | vor 0min | 🟢 aktiv |
 | Norbert Marte Immobilien | 112247 | 5.1 | 12380/22020 | vor 0min | 🟢 aktiv |
 | ImmoSmart | 106921 | 4.9 | 19500/22020 | vor 8d | 🟡 inaktiv (lange leer) |
@@ -63,14 +63,14 @@ _Letzte Run-Zusammenfassung: 460 scraped, 0 matches, 0 sent_
 | Wagnis | 12421 | 0.6 | 12421/22020 | vor 0min | 🟢 aktiv |
 | Isar Wohnbaugenossenschaft (IWG) | 11548 | 0.8 | 11548/14708 | vor 30d | 🟡 inaktiv (lange leer) |
 | HARPUT | 11259 | 0.5 | 2167/22020 | vor 0min | 🟢 aktiv |
-| Finestep Immobilien | 10986 | 0.5 | 1270/22020 | vor 45min | 🟢 aktiv |
+| Finestep Immobilien | 10995 | 0.5 | 1271/22020 | vor 0min | 🟢 aktiv |
 | Egger Immobilien | 8452 | 0.4 | 8452/22020 | vor 134d | 🟡 inaktiv (lange leer) |
 | Immobilie1 | 5144 | 0.2 | 5144/22020 | vor 81d | 🟡 inaktiv (lange leer) |
 | Schmid Stefan Hausverwaltung | 4480 | 0.2 | 3713/22020 | vor 0min | 🟢 aktiv |
 | Riedl Hausverwaltung | 3055 | 0.1 | 1142/22020 | vor 0min | 🟢 aktiv |
-| Email Inbox | 3052 | 0.1 | 2295/22020 | vor 45min | 🟢 aktiv |
+| Email Inbox | 3052 | 0.1 | 2295/22020 | vor 48min | 🟢 aktiv |
 | EBM München | 1746 | 0.1 | 1739/22020 | vor 11d | 🟡 inaktiv (lange leer) |
-| Friedl Maier Immobilien | 1659 | 0.1 | 1659/22020 | vor 45min | 🟢 aktiv |
+| Friedl Maier Immobilien | 1660 | 0.1 | 1660/22020 | vor 0min | 🟢 aktiv |
 | Immowelt | 64 | 0.0 | 2/22020 | vor 163d | 🟡 inaktiv (lange leer) |
 | Drescher Immobilien | 20 | 10.0 | 2/2 | vor 219d | 🟢 aktiv |
 | Munich Property | 10 | 5.0 | 2/2 | vor 219d | 🟢 aktiv |
