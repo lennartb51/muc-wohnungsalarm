@@ -1,317 +1,317 @@
 # Adapter-Statistik
 
-_Auto-generiert. Letzter Run: 2026-12-25T15:18:33+00:00_  
-_Total Runs: 22019_  
-_Letzte Run-Zusammenfassung: 459 scraped, 0 matches, 0 sent_
+_Auto-generiert. Letzter Run: 2026-12-25T15:33:37+00:00_  
+_Total Runs: 22020_  
+_Letzte Run-Zusammenfassung: 460 scraped, 0 matches, 0 sent_
 
 ## Adapter-Übersicht
 
 | Adapter | Scraped (Σ) | Avg/Run | Runs aktiv | Letzte Aktivität | Status |
 |---|---:|---:|---|---|---|
-| Park Avenue Immobilien | 815565 | 37.0 | 21731/22019 | vor 0min | 🟢 aktiv |
-| KPC Immobilien | 727767 | 35.6 | 20438/20452 | vor 0min | 🟢 aktiv |
-| Immobilien Schlamp | 674895 | 30.7 | 21874/22019 | vor 0min | 🟢 aktiv |
+| Park Avenue Immobilien | 815568 | 37.0 | 21732/22020 | vor 0min | 🟢 aktiv |
+| KPC Immobilien | 727809 | 35.6 | 20439/20453 | vor 0min | 🟢 aktiv |
+| Immobilien Schlamp | 674928 | 30.7 | 21875/22020 | vor 0min | 🟢 aktiv |
 | Citigrund | 596772 | 81.6 | 7151/7312 | vor 146d | 🟢 aktiv |
-| Pandion Service | 593386 | 26.9 | 22012/22019 | vor 0min | 🟢 aktiv |
-| WSB Bayern | 592607 | 26.9 | 21274/22019 | vor 0min | 🟢 aktiv |
-| ohne-makler.net | 528283 | 24.0 | 22012/22019 | vor 0min | 🟢 aktiv |
-| Nuroa | 495887 | 22.5 | 21883/22019 | vor 0min | 🟢 aktiv |
-| Immobilo | 456303 | 20.7 | 21989/22019 | vor 0min | 🟢 aktiv |
-| SZ Immobilien | 450878 | 20.5 | 21996/22019 | vor 0min | 🟢 aktiv |
-| Idowa | 440651 | 20.0 | 21991/22019 | vor 0min | 🟢 aktiv |
-| FAZ Immobilien | 418956 | 19.0 | 21988/22019 | vor 0min | 🟢 aktiv |
-| BVK Immobilien | 413362 | 28.1 | 14682/14707 | vor 0min | 🟢 aktiv |
-| WG-Gesucht | 397936 | 18.1 | 14314/22019 | vor 71d | 🟡 inaktiv (lange leer) |
-| Engel & Völkers | 351322 | 16.0 | 21810/22019 | vor 0min | 🟢 aktiv |
-| Heimhuber Immobilien | 243510 | 11.1 | 21984/22019 | vor 0min | 🟢 aktiv |
-| Wegener Immobilien | 242190 | 11.0 | 22018/22019 | vor 0min | 🟢 aktiv |
-| Wohnreferat München | 226460 | 10.3 | 21363/22019 | vor 30min | 🟢 aktiv |
-| Idowa Altstadt-Lehel | 223548 | 10.2 | 21984/22019 | vor 0min | 🟢 aktiv |
-| Immo-Hyp | 195581 | 8.9 | 21972/22019 | vor 0min | 🟢 aktiv |
-| Ab ins Zuhause | 160769 | 7.3 | 20124/22019 | vor 0min | 🟢 aktiv |
-| Hegerich Immobilien | 153789 | 7.0 | 21983/22019 | vor 0min | 🟢 aktiv |
-| Franziskanerhof | 135496 | 6.2 | 21995/22019 | vor 0min | 🟢 aktiv |
-| EP Immobilien | 125550 | 5.7 | 21598/22019 | vor 30min | 🟢 aktiv |
-| Rosenberger Immobilien | 125311 | 5.7 | 21908/22019 | vor 0min | 🟢 aktiv |
-| Chalet Immobilien | 121368 | 5.5 | 21999/22019 | vor 0min | 🟢 aktiv |
-| Sedlmayr AG | 120684 | 5.5 | 21333/22019 | vor 30min | 🟢 aktiv |
-| Immler Martin Hausverwaltung | 119294 | 5.4 | 22019/22019 | vor 0min | 🟢 aktiv |
-| Norbert Marte Immobilien | 112238 | 5.1 | 12379/22019 | vor 0min | 🟢 aktiv |
-| ImmoSmart | 106921 | 4.9 | 19500/22019 | vor 7d | 🟡 inaktiv (lange leer) |
-| Pienzenauer Immobilien | 101837 | 4.6 | 17586/22017 | vor 0min | 🟢 aktiv |
-| DIBAG | 86288 | 3.9 | 21572/22019 | vor 0min | 🟢 aktiv |
-| Rohrer Firmengruppe | 82951 | 3.8 | 21887/22019 | vor 0min | 🟢 aktiv |
-| VS Immobilienservice | 78086 | 3.5 | 22013/22019 | vor 0min | 🟢 aktiv |
-| GVG Net | 70538 | 3.2 | 21975/22019 | vor 0min | 🟢 aktiv |
-| LPE Immobilien | 66329 | 3.0 | 19231/22019 | vor 2d | 🟡 inaktiv (lange leer) |
-| KSWM | 65388 | 3.0 | 20896/22019 | vor 0min | 🟢 aktiv |
-| Scheel Immobilien | 52864 | 2.4 | 21795/22019 | vor 0min | 🟢 aktiv |
-| Alsaol | 52473 | 2.4 | 22005/22019 | vor 0min | 🟢 aktiv |
-| Kleinanzeigen | 51249 | 2.3 | 10592/22019 | vor 115d | 🟡 inaktiv (lange leer) |
-| HI Wohnbau | 50218 | 2.3 | 22006/22019 | vor 0min | 🟢 aktiv |
-| Rogers Immobilien | 41625 | 1.9 | 20631/22019 | vor 0min | 🟢 aktiv |
-| KLN Immobilien | 38075 | 1.7 | 19593/22019 | vor 0min | 🟢 aktiv |
-| Südhausbau | 36046 | 1.6 | 21339/22019 | vor 0min | 🟢 aktiv |
-| Eichler Immobilien | 26754 | 1.2 | 12683/22019 | vor 81d | 🟡 inaktiv (lange leer) |
-| DAHLER München | 21997 | 1.0 | 21997/22019 | vor 0min | 🟢 aktiv |
-| Vonovia | 21996 | 1.0 | 21996/22019 | vor 0min | 🟢 aktiv |
-| Maier Immobilien | 21698 | 1.0 | 21698/22019 | vor 0min | 🟢 aktiv |
-| Dawonia | 20792 | 0.9 | 20792/22019 | vor 0min | 🟢 aktiv |
-| Immobilien Schneider | 19644 | 0.9 | 19644/22019 | vor 0min | 🟢 aktiv |
-| Immovision München | 16957 | 0.8 | 16957/22019 | vor 18d | 🟡 inaktiv (lange leer) |
-| Lehmann Hueber | 15941 | 0.7 | 6060/22019 | vor 158d | 🟡 inaktiv (lange leer) |
-| Wagnis | 12420 | 0.6 | 12420/22019 | vor 0min | 🟢 aktiv |
-| Isar Wohnbaugenossenschaft (IWG) | 11548 | 0.8 | 11548/14707 | vor 30d | 🟡 inaktiv (lange leer) |
-| HARPUT | 11254 | 0.5 | 2166/22019 | vor 0min | 🟢 aktiv |
-| Finestep Immobilien | 10986 | 0.5 | 1270/22019 | vor 30min | 🟢 aktiv |
-| Egger Immobilien | 8452 | 0.4 | 8452/22019 | vor 134d | 🟡 inaktiv (lange leer) |
-| Immobilie1 | 5144 | 0.2 | 5144/22019 | vor 81d | 🟡 inaktiv (lange leer) |
-| Schmid Stefan Hausverwaltung | 4479 | 0.2 | 3712/22019 | vor 0min | 🟢 aktiv |
-| Riedl Hausverwaltung | 3053 | 0.1 | 1141/22019 | vor 0min | 🟢 aktiv |
-| Email Inbox | 3052 | 0.1 | 2295/22019 | vor 30min | 🟢 aktiv |
-| EBM München | 1746 | 0.1 | 1739/22019 | vor 11d | 🟡 inaktiv (lange leer) |
-| Friedl Maier Immobilien | 1659 | 0.1 | 1659/22019 | vor 30min | 🟢 aktiv |
-| Immowelt | 64 | 0.0 | 2/22019 | vor 163d | 🟡 inaktiv (lange leer) |
+| Pandion Service | 593404 | 26.9 | 22013/22020 | vor 0min | 🟢 aktiv |
+| WSB Bayern | 592622 | 26.9 | 21275/22020 | vor 0min | 🟢 aktiv |
+| ohne-makler.net | 528307 | 24.0 | 22013/22020 | vor 0min | 🟢 aktiv |
+| Nuroa | 495912 | 22.5 | 21884/22020 | vor 0min | 🟢 aktiv |
+| Immobilo | 456323 | 20.7 | 21990/22020 | vor 0min | 🟢 aktiv |
+| SZ Immobilien | 450899 | 20.5 | 21997/22020 | vor 0min | 🟢 aktiv |
+| Idowa | 440670 | 20.0 | 21992/22020 | vor 0min | 🟢 aktiv |
+| FAZ Immobilien | 418974 | 19.0 | 21989/22020 | vor 0min | 🟢 aktiv |
+| BVK Immobilien | 413406 | 28.1 | 14683/14708 | vor 0min | 🟢 aktiv |
+| WG-Gesucht | 397936 | 18.1 | 14314/22020 | vor 71d | 🟡 inaktiv (lange leer) |
+| Engel & Völkers | 351332 | 16.0 | 21811/22020 | vor 0min | 🟢 aktiv |
+| Heimhuber Immobilien | 243520 | 11.1 | 21985/22020 | vor 0min | 🟢 aktiv |
+| Wegener Immobilien | 242201 | 11.0 | 22019/22020 | vor 0min | 🟢 aktiv |
+| Wohnreferat München | 226460 | 10.3 | 21363/22020 | vor 45min | 🟢 aktiv |
+| Idowa Altstadt-Lehel | 223553 | 10.2 | 21985/22020 | vor 0min | 🟢 aktiv |
+| Immo-Hyp | 195592 | 8.9 | 21973/22020 | vor 0min | 🟢 aktiv |
+| Ab ins Zuhause | 160777 | 7.3 | 20125/22020 | vor 0min | 🟢 aktiv |
+| Hegerich Immobilien | 153796 | 7.0 | 21984/22020 | vor 0min | 🟢 aktiv |
+| Franziskanerhof | 135509 | 6.2 | 21996/22020 | vor 0min | 🟢 aktiv |
+| EP Immobilien | 125550 | 5.7 | 21598/22020 | vor 45min | 🟢 aktiv |
+| Rosenberger Immobilien | 125318 | 5.7 | 21909/22020 | vor 0min | 🟢 aktiv |
+| Chalet Immobilien | 121373 | 5.5 | 22000/22020 | vor 0min | 🟢 aktiv |
+| Sedlmayr AG | 120684 | 5.5 | 21333/22020 | vor 45min | 🟢 aktiv |
+| Immler Martin Hausverwaltung | 119298 | 5.4 | 22020/22020 | vor 0min | 🟢 aktiv |
+| Norbert Marte Immobilien | 112247 | 5.1 | 12380/22020 | vor 0min | 🟢 aktiv |
+| ImmoSmart | 106921 | 4.9 | 19500/22020 | vor 8d | 🟡 inaktiv (lange leer) |
+| Pienzenauer Immobilien | 101850 | 4.6 | 17587/22018 | vor 0min | 🟢 aktiv |
+| DIBAG | 86292 | 3.9 | 21573/22020 | vor 0min | 🟢 aktiv |
+| Rohrer Firmengruppe | 82969 | 3.8 | 21888/22020 | vor 0min | 🟢 aktiv |
+| VS Immobilienservice | 78089 | 3.5 | 22014/22020 | vor 0min | 🟢 aktiv |
+| GVG Net | 70542 | 3.2 | 21976/22020 | vor 0min | 🟢 aktiv |
+| LPE Immobilien | 66329 | 3.0 | 19231/22020 | vor 2d | 🟡 inaktiv (lange leer) |
+| KSWM | 65393 | 3.0 | 20897/22020 | vor 0min | 🟢 aktiv |
+| Scheel Immobilien | 52867 | 2.4 | 21796/22020 | vor 0min | 🟢 aktiv |
+| Alsaol | 52474 | 2.4 | 22006/22020 | vor 0min | 🟢 aktiv |
+| Kleinanzeigen | 51249 | 2.3 | 10592/22020 | vor 115d | 🟡 inaktiv (lange leer) |
+| HI Wohnbau | 50223 | 2.3 | 22007/22020 | vor 0min | 🟢 aktiv |
+| Rogers Immobilien | 41626 | 1.9 | 20632/22020 | vor 0min | 🟢 aktiv |
+| KLN Immobilien | 38077 | 1.7 | 19594/22020 | vor 0min | 🟢 aktiv |
+| Südhausbau | 36051 | 1.6 | 21340/22020 | vor 0min | 🟢 aktiv |
+| Eichler Immobilien | 26754 | 1.2 | 12683/22020 | vor 81d | 🟡 inaktiv (lange leer) |
+| DAHLER München | 21998 | 1.0 | 21998/22020 | vor 0min | 🟢 aktiv |
+| Vonovia | 21997 | 1.0 | 21997/22020 | vor 0min | 🟢 aktiv |
+| Maier Immobilien | 21699 | 1.0 | 21699/22020 | vor 0min | 🟢 aktiv |
+| Dawonia | 20793 | 0.9 | 20793/22020 | vor 0min | 🟢 aktiv |
+| Immobilien Schneider | 19645 | 0.9 | 19645/22020 | vor 0min | 🟢 aktiv |
+| Immovision München | 16957 | 0.8 | 16957/22020 | vor 18d | 🟡 inaktiv (lange leer) |
+| Lehmann Hueber | 15941 | 0.7 | 6060/22020 | vor 158d | 🟡 inaktiv (lange leer) |
+| Wagnis | 12421 | 0.6 | 12421/22020 | vor 0min | 🟢 aktiv |
+| Isar Wohnbaugenossenschaft (IWG) | 11548 | 0.8 | 11548/14708 | vor 30d | 🟡 inaktiv (lange leer) |
+| HARPUT | 11259 | 0.5 | 2167/22020 | vor 0min | 🟢 aktiv |
+| Finestep Immobilien | 10986 | 0.5 | 1270/22020 | vor 45min | 🟢 aktiv |
+| Egger Immobilien | 8452 | 0.4 | 8452/22020 | vor 134d | 🟡 inaktiv (lange leer) |
+| Immobilie1 | 5144 | 0.2 | 5144/22020 | vor 81d | 🟡 inaktiv (lange leer) |
+| Schmid Stefan Hausverwaltung | 4480 | 0.2 | 3713/22020 | vor 0min | 🟢 aktiv |
+| Riedl Hausverwaltung | 3055 | 0.1 | 1142/22020 | vor 0min | 🟢 aktiv |
+| Email Inbox | 3052 | 0.1 | 2295/22020 | vor 45min | 🟢 aktiv |
+| EBM München | 1746 | 0.1 | 1739/22020 | vor 11d | 🟡 inaktiv (lange leer) |
+| Friedl Maier Immobilien | 1659 | 0.1 | 1659/22020 | vor 45min | 🟢 aktiv |
+| Immowelt | 64 | 0.0 | 2/22020 | vor 163d | 🟡 inaktiv (lange leer) |
 | Drescher Immobilien | 20 | 10.0 | 2/2 | vor 219d | 🟢 aktiv |
 | Munich Property | 10 | 5.0 | 2/2 | vor 219d | 🟢 aktiv |
-| Immobilien Lederer | 8 | 0.0 | 4/22019 | vor 55d | 🟡 inaktiv (lange leer) |
-| A&C Immobilien | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| ACM Immobilien Hausverwaltung | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
+| Immobilien Lederer | 8 | 0.0 | 4/22020 | vor 55d | 🟡 inaktiv (lange leer) |
+| A&C Immobilien | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| ACM Immobilien Hausverwaltung | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
 | ADM GmbH Hausverwaltung | 0 | 0.0 | 0/2 | nie | ⚪ leer (nie aktiv) |
-| admincasa Hausverwaltung | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| ADVISUM Hausverwaltung | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
+| admincasa Hausverwaltung | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| ADVISUM Hausverwaltung | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
 | Aigner Immobilien | 0 | 0.0 | 0/2 | nie | ⚪ leer (nie aktiv) |
-| AIMAG Immobilien-Management | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Andreas Hage Immobilien | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
+| AIMAG Immobilien-Management | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Andreas Hage Immobilien | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
 | anima Immobilien Verwaltung | 0 | 0.0 | 0/2 | nie | ⚪ leer (nie aktiv) |
-| Apfelbeck | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| ARCO / Zinkl Hausverwaltung | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Arendt Hausverwaltung | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Arivon Service | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Arnold Ingeborg Immobilien | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| ASI Immobilienverwaltungen | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
+| Apfelbeck | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| ARCO / Zinkl Hausverwaltung | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Arendt Hausverwaltung | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Arivon Service | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Arnold Ingeborg Immobilien | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| ASI Immobilienverwaltungen | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
 | Aufbau West Innovationspark HV | 0 | 0.0 | 0/2 | nie | ⚪ leer (nie aktiv) |
-| AV Immobilien | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| AWV München | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
+| AV Immobilien | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| AWV München | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
 | B.I.G. Hausverwaltung | 0 | 0.0 | 0/2 | nie | ⚪ leer (nie aktiv) |
-| Baugenossenschaft München-Süd | 0 | 0.0 | 0/14707 | nie | ⚪ leer (nie aktiv) |
-| Baugenossenschaft von 1871 | 0 | 0.0 | 0/14707 | nie | ⚪ leer (nie aktiv) |
-| Bauverein Giesing | 0 | 0.0 | 0/14707 | nie | ⚪ leer (nie aktiv) |
-| Bauverein München-Haidhausen | 0 | 0.0 | 0/14707 | nie | ⚪ leer (nie aktiv) |
+| Baugenossenschaft München-Süd | 0 | 0.0 | 0/14708 | nie | ⚪ leer (nie aktiv) |
+| Baugenossenschaft von 1871 | 0 | 0.0 | 0/14708 | nie | ⚪ leer (nie aktiv) |
+| Bauverein Giesing | 0 | 0.0 | 0/14708 | nie | ⚪ leer (nie aktiv) |
+| Bauverein München-Haidhausen | 0 | 0.0 | 0/14708 | nie | ⚪ leer (nie aktiv) |
 | Bayerische Hausbau Management | 0 | 0.0 | 0/2 | nie | ⚪ leer (nie aktiv) |
-| Bayerische Immobilien Management | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| BayernHeim | 0 | 0.0 | 0/14707 | nie | ⚪ leer (nie aktiv) |
+| Bayerische Immobilien Management | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| BayernHeim | 0 | 0.0 | 0/14708 | nie | ⚪ leer (nie aktiv) |
 | BC Hausverwaltung & Immobilien | 0 | 0.0 | 0/2 | nie | ⚪ leer (nie aktiv) |
-| Bettinger Norbert Hausverwaltung | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| BG Hartmannshofen | 0 | 0.0 | 0/14707 | nie | ⚪ leer (nie aktiv) |
-| BG München-Oberwiesenfeld | 0 | 0.0 | 0/14707 | nie | ⚪ leer (nie aktiv) |
-| Boos & Co Verwaltung | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Born Wohnungsbau | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Bossert Immobilien | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| BPL Immobilien | 0 | 0.0 | 0/14707 | nie | ⚪ leer (nie aktiv) |
-| BPV Hausverwaltung | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Brauner Fred Hausverwaltung | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| BUWOG Immobilien Treuhand | 0 | 0.0 | 0/14707 | nie | ⚪ leer (nie aktiv) |
-| BVG Verwaltung | 0 | 0.0 | 0/14707 | nie | ⚪ leer (nie aktiv) |
-| CAPERA Immobilien | 0 | 0.0 | 0/14707 | nie | ⚪ leer (nie aktiv) |
+| Bettinger Norbert Hausverwaltung | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| BG Hartmannshofen | 0 | 0.0 | 0/14708 | nie | ⚪ leer (nie aktiv) |
+| BG München-Oberwiesenfeld | 0 | 0.0 | 0/14708 | nie | ⚪ leer (nie aktiv) |
+| Boos & Co Verwaltung | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Born Wohnungsbau | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Bossert Immobilien | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| BPL Immobilien | 0 | 0.0 | 0/14708 | nie | ⚪ leer (nie aktiv) |
+| BPV Hausverwaltung | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Brauner Fred Hausverwaltung | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| BUWOG Immobilien Treuhand | 0 | 0.0 | 0/14708 | nie | ⚪ leer (nie aktiv) |
+| BVG Verwaltung | 0 | 0.0 | 0/14708 | nie | ⚪ leer (nie aktiv) |
+| CAPERA Immobilien | 0 | 0.0 | 0/14708 | nie | ⚪ leer (nie aktiv) |
 | Castle Eigentum | 0 | 0.0 | 0/2 | nie | ⚪ leer (nie aktiv) |
-| CM CASA Hausverwaltung | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Cohaus München | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Concept-Real Hausverwaltungs | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Constantis | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| conta Immobilien-Gruppe | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| D. Baumann Immobilien | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
+| CM CASA Hausverwaltung | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Cohaus München | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Concept-Real Hausverwaltungs | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Constantis | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| conta Immobilien-Gruppe | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| D. Baumann Immobilien | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
 | Dall'Armi Immobilienverwaltung | 0 | 0.0 | 0/2 | nie | ⚪ leer (nie aktiv) |
-| Danhuber Haus- und Vermögensverwaltung | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| DHG-Hausverwaltung Fischbaum | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Dietzel GbR Vermietung | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Diez Grundstücks | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Dimperl & Sohn Hausverwaltung | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| DOMINO Haus- und Grundbesitz | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Dr. Hanns Maier / Hamabau | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Drost & Reidler / Voelkner | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
+| Danhuber Haus- und Vermögensverwaltung | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| DHG-Hausverwaltung Fischbaum | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Dietzel GbR Vermietung | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Diez Grundstücks | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Dimperl & Sohn Hausverwaltung | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| DOMINO Haus- und Grundbesitz | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Dr. Hanns Maier / Hamabau | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Drost & Reidler / Voelkner | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
 | E. Schmaus Hausverwaltung | 0 | 0.0 | 0/2 | nie | ⚪ leer (nie aktiv) |
 | EFIMA AG | 0 | 0.0 | 0/2 | nie | ⚪ leer (nie aktiv) |
-| EIGENSCHINK Grundstücksverwaltung | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Eisenbahner-BG München-Ost | 0 | 0.0 | 0/14707 | nie | ⚪ leer (nie aktiv) |
-| ELVIRA Immo | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
+| EIGENSCHINK Grundstücksverwaltung | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Eisenbahner-BG München-Ost | 0 | 0.0 | 0/14708 | nie | ⚪ leer (nie aktiv) |
+| ELVIRA Immo | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
 | Empetus Hausverwaltung | 0 | 0.0 | 0/2 | nie | ⚪ leer (nie aktiv) |
-| Enzenhöfer Hausverwaltung | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Erl Wilhelm Verwaltung | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| ERTL.IMMO | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
+| Enzenhöfer Hausverwaltung | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Erl Wilhelm Verwaltung | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| ERTL.IMMO | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
 | Etcos Immobilien Management | 0 | 0.0 | 0/2 | nie | ⚪ leer (nie aktiv) |
-| F. Schlagenhaufer Hausverwaltung | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| FGHM | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| First Class Immobilien | 0 | 0.0 | 0/20452 | nie | ⚪ leer (nie aktiv) |
+| F. Schlagenhaufer Hausverwaltung | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| FGHM | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| First Class Immobilien | 0 | 0.0 | 0/20453 | nie | ⚪ leer (nie aktiv) |
 | Fischer / Keilich Hausverwaltung | 0 | 0.0 | 0/2 | nie | ⚪ leer (nie aktiv) |
-| Fleckenstein Immobilien | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Foisinger Miethausverwaltungen | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
+| Fleckenstein Immobilien | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Foisinger Miethausverwaltungen | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
 | Franke & Leal Hausverwaltung | 0 | 0.0 | 0/2 | nie | ⚪ leer (nie aktiv) |
-| Fries & Co Grundstücksverwaltung | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Fritz Kuschel u Söhne | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Fritz N. Osterried Immobilien | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Frommhold Maximilian Hausverwaltung | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| G&S Hausverwaltung | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Garant Immo | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
+| Fries & Co Grundstücksverwaltung | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Fritz Kuschel u Söhne | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Fritz N. Osterried Immobilien | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Frommhold Maximilian Hausverwaltung | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| G&S Hausverwaltung | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Garant Immo | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
 | GATT Hausverwaltung | 0 | 0.0 | 0/2 | nie | ⚪ leer (nie aktiv) |
-| Gegenfurtner Helmut Hausverwaltung | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| GEMA Gebäudemanagement | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| GFBW München | 0 | 0.0 | 0/14707 | nie | ⚪ leer (nie aktiv) |
-| GFF Hausverwaltung | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| GID München | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
+| Gegenfurtner Helmut Hausverwaltung | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| GEMA Gebäudemanagement | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| GFBW München | 0 | 0.0 | 0/14708 | nie | ⚪ leer (nie aktiv) |
+| GFF Hausverwaltung | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| GID München | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
 | GLOBAL Institut Immobilien | 0 | 0.0 | 0/2 | nie | ⚪ leer (nie aktiv) |
-| Graphigrund Hausverwaltung | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Grassl Gertraud Hausverwaltung | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Gruber Günther Hausverwaltung | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Gruber Herbert Hausverwaltung | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| GWG Gruppe München | 0 | 0.0 | 0/14707 | nie | ⚪ leer (nie aktiv) |
+| Graphigrund Hausverwaltung | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Grassl Gertraud Hausverwaltung | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Gruber Günther Hausverwaltung | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Gruber Herbert Hausverwaltung | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| GWG Gruppe München | 0 | 0.0 | 0/14708 | nie | ⚪ leer (nie aktiv) |
 | Günthert & Gollmann | 0 | 0.0 | 0/2 | nie | ⚪ leer (nie aktiv) |
-| HADIEFA Hausverwaltung | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
+| HADIEFA Hausverwaltung | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
 | Hahn & Schmid Immobilien | 0 | 0.0 | 0/2 | nie | ⚪ leer (nie aktiv) |
-| Hammerla Hausverwaltung | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Hans Sieber | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
+| Hammerla Hausverwaltung | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Hans Sieber | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
 | Harinali | 0 | 0.0 | 0/2 | nie | ⚪ leer (nie aktiv) |
-| Hartlaub / Cocon Immobilienstiftung | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Hartmann Immoinvest | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Haus-Treu-Süd | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Hausgrund München | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Hauskonzept Hausverwaltungs | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Hausverwaltung Geisinger | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Hausverwaltung Heinz Zimmermann | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Hausverwaltung Moosach / Meinhart | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Hausverwaltung Nymphenburg HVN | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Hausverwaltung Pharao | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Hausverwaltung Potzler | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Hausverwaltung Schmidt | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Hausverwaltung WEMA | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Hausverwaltung-SG | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| HAVAU Immobilien | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Heimbau Bayern | 0 | 0.0 | 0/14707 | nie | ⚪ leer (nie aktiv) |
-| Heimstättenbaugenossenschaft Pasing | 0 | 0.0 | 0/14707 | nie | ⚪ leer (nie aktiv) |
-| Herbst Immobilienverwaltung | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| HGSK Hausverwaltung | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Hinterseer Peter Hausverwaltung | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| HIS Real Estate | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| HOMEFacilities Seelbach | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Homewise GmbH | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Horrer Immobilien | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| HS-Immoteam | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| HV Durner | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| HV Papa | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| HVK Grundbesitz | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Häusl | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Häusl Peter Hausverwaltung | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| ifena Hausverwaltung | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| IGEWO | 0 | 0.0 | 0/14707 | nie | ⚪ leer (nie aktiv) |
+| Hartlaub / Cocon Immobilienstiftung | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Hartmann Immoinvest | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Haus-Treu-Süd | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Hausgrund München | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Hauskonzept Hausverwaltungs | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Hausverwaltung Geisinger | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Hausverwaltung Heinz Zimmermann | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Hausverwaltung Moosach / Meinhart | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Hausverwaltung Nymphenburg HVN | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Hausverwaltung Pharao | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Hausverwaltung Potzler | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Hausverwaltung Schmidt | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Hausverwaltung WEMA | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Hausverwaltung-SG | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| HAVAU Immobilien | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Heimbau Bayern | 0 | 0.0 | 0/14708 | nie | ⚪ leer (nie aktiv) |
+| Heimstättenbaugenossenschaft Pasing | 0 | 0.0 | 0/14708 | nie | ⚪ leer (nie aktiv) |
+| Herbst Immobilienverwaltung | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| HGSK Hausverwaltung | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Hinterseer Peter Hausverwaltung | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| HIS Real Estate | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| HOMEFacilities Seelbach | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Homewise GmbH | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Horrer Immobilien | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| HS-Immoteam | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| HV Durner | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| HV Papa | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| HVK Grundbesitz | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Häusl | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Häusl Peter Hausverwaltung | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| ifena Hausverwaltung | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| IGEWO | 0 | 0.0 | 0/14708 | nie | ⚪ leer (nie aktiv) |
 | ihr-WEGVerwalter | 0 | 0.0 | 0/2 | nie | ⚪ leer (nie aktiv) |
-| IMCON Immobilien Consulting | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Immobilien Boos | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Immobilien Mößel | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Immobilien PS | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Immobilien Zippold | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Immobilienbüro 24 | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Impro Hausverwaltung | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| IMV Immobilien Management | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Interco Grundbesitz / Suedboden | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| IntigrA Immobilien Management | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Isaria Hausverwaltung | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| J. Rüprich Hausverwaltungen | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
+| IMCON Immobilien Consulting | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Immobilien Boos | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Immobilien Mößel | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Immobilien PS | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Immobilien Zippold | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Immobilienbüro 24 | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Impro Hausverwaltung | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| IMV Immobilien Management | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Interco Grundbesitz / Suedboden | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| IntigrA Immobilien Management | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Isaria Hausverwaltung | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| J. Rüprich Hausverwaltungen | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
 | Johann Landstorfer Immobilien | 0 | 0.0 | 0/2 | nie | ⚪ leer (nie aktiv) |
-| Jugan Investmentverwaltung | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Kaltenberger HV | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| KIP Immobilien | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| KITHAN GmbH | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| KLATTE Immobilien | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Klaus Hausverwaltung | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Krautbauer Ernst Immobilien | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Kribitzneck Anton Hausverwaltung | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Krinninger Immobilien | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Küffel Werner Hausverwaltung | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Landlord Immobilien Verwaltung | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Lederer Max | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| LEG Wohnen | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
+| Jugan Investmentverwaltung | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Kaltenberger HV | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| KIP Immobilien | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| KITHAN GmbH | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| KLATTE Immobilien | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Klaus Hausverwaltung | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Krautbauer Ernst Immobilien | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Kribitzneck Anton Hausverwaltung | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Krinninger Immobilien | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Küffel Werner Hausverwaltung | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Landlord Immobilien Verwaltung | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Lederer Max | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| LEG Wohnen | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
 | Leuchtenberger Immobilien | 0 | 0.0 | 0/2 | nie | ⚪ leer (nie aktiv) |
-| LIKKA Immobilien | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Ljubicic Hausverwaltung | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| M-Haus Hausverwaltung | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Maneum Hausverwaltung | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| MARAX | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Margot Ludl Immobilienbetreuung | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
+| LIKKA Immobilien | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Ljubicic Hausverwaltung | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| M-Haus Hausverwaltung | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Maneum Hausverwaltung | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| MARAX | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Margot Ludl Immobilienbetreuung | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
 | meinestadt.de München | 0 | 0.0 | 0/2 | nie | ⚪ leer (nie aktiv) |
-| Merkl Haus- und Grundstücksverwaltung | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| MG Haus- und Vermögensverwaltung | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| MHM Hausverwaltungs | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Minga HV | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| MONACHIA | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| MSH Immobilien | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| MuM Real Estates / Winkler | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
+| Merkl Haus- und Grundstücksverwaltung | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| MG Haus- und Vermögensverwaltung | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| MHM Hausverwaltungs | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Minga HV | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| MONACHIA | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| MSH Immobilien | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| MuM Real Estates / Winkler | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
 | Mutzhas Immobilien | 0 | 0.0 | 0/2 | nie | ⚪ leer (nie aktiv) |
 | mvh Immobilienverwaltung München | 0 | 0.0 | 0/2 | nie | ⚪ leer (nie aktiv) |
-| München Inter Hausverwaltung | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Münchener Kleinwohnungs-BG | 0 | 0.0 | 0/14707 | nie | ⚪ leer (nie aktiv) |
-| Münchner Baugenossenschaft | 0 | 0.0 | 0/14707 | nie | ⚪ leer (nie aktiv) |
-| Münchner Mietbörse | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Münchner Wochenanzeiger | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Münchner Wohnen | 0 | 0.0 | 0/14707 | nie | ⚪ leer (nie aktiv) |
-| Münchner Zentralbaugenossenschaft | 0 | 0.0 | 0/14707 | nie | ⚪ leer (nie aktiv) |
+| München Inter Hausverwaltung | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Münchener Kleinwohnungs-BG | 0 | 0.0 | 0/14708 | nie | ⚪ leer (nie aktiv) |
+| Münchner Baugenossenschaft | 0 | 0.0 | 0/14708 | nie | ⚪ leer (nie aktiv) |
+| Münchner Mietbörse | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Münchner Wochenanzeiger | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Münchner Wohnen | 0 | 0.0 | 0/14708 | nie | ⚪ leer (nie aktiv) |
+| Münchner Zentralbaugenossenschaft | 0 | 0.0 | 0/14708 | nie | ⚪ leer (nie aktiv) |
 | Nymphenburger Grund Verwaltung | 0 | 0.0 | 0/2 | nie | ⚪ leer (nie aktiv) |
-| OBM Hausverwaltung München | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Oellbrunner | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Oertle Hausverwaltung | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Omnium Hausverwaltung | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
+| OBM Hausverwaltung München | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Oellbrunner | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Oertle Hausverwaltung | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Omnium Hausverwaltung | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
 | P. Traut Hausverwaltung | 0 | 0.0 | 0/2 | nie | ⚪ leer (nie aktiv) |
-| PARTNER Immobilien Vermittlung | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
+| PARTNER Immobilien Vermittlung | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
 | PARTNER Immobilien-Verwaltung | 0 | 0.0 | 0/2 | nie | ⚪ leer (nie aktiv) |
-| Peter Wild | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Postbaugenossenschaft München | 0 | 0.0 | 0/14707 | nie | ⚪ leer (nie aktiv) |
-| Prager Liegenschaftsverwaltung | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Projekt M Immobilien | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Prospera Immobilien | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Pöttinger | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| RB Vermögensverwaltung | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| RE/MAX Prime München | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Riedel Immobilien | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Ries Immobilien KG | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Roedel / DerWohnraum | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Roethig Immobilien | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Rohrer Immobilien | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Roth Immobilienverwaltung | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Rudolf Schäfer | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| S2H Immobilienmanagement | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Schad & Nebauer | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Schaefer Christian Hausverwaltung | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Schenk Mariele Hausverwaltung | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
+| Peter Wild | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Postbaugenossenschaft München | 0 | 0.0 | 0/14708 | nie | ⚪ leer (nie aktiv) |
+| Prager Liegenschaftsverwaltung | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Projekt M Immobilien | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Prospera Immobilien | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Pöttinger | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| RB Vermögensverwaltung | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| RE/MAX Prime München | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Riedel Immobilien | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Ries Immobilien KG | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Roedel / DerWohnraum | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Roethig Immobilien | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Rohrer Immobilien | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Roth Immobilienverwaltung | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Rudolf Schäfer | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| S2H Immobilienmanagement | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Schad & Nebauer | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Schaefer Christian Hausverwaltung | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Schenk Mariele Hausverwaltung | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
 | Schuhmann Verwaltung | 0 | 0.0 | 0/2 | nie | ⚪ leer (nie aktiv) |
-| Schwabinger Immobilien | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Schwerdt Tobias Immobilien | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Schön Immobilien | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| SEHAG Hausverwaltung | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| SIS Immobilien | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Solitär Immobilienverwaltung | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Sollner Grundbesitzverwaltung | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Sonntag Horst Hausverwaltung | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Stockmayr-Kielleuthner | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Stoll Hausverwaltungen | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Strondl Hausverwaltung | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Tectareal Property Management | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
+| Schwabinger Immobilien | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Schwerdt Tobias Immobilien | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Schön Immobilien | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| SEHAG Hausverwaltung | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| SIS Immobilien | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Solitär Immobilienverwaltung | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Sollner Grundbesitzverwaltung | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Sonntag Horst Hausverwaltung | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Stockmayr-Kielleuthner | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Stoll Hausverwaltungen | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Strondl Hausverwaltung | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Tectareal Property Management | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
 | Teichmann Hausverwaltungen | 0 | 0.0 | 0/2 | nie | ⚪ leer (nie aktiv) |
-| TERRA Danhuber | 0 | 0.0 | 0/14707 | nie | ⚪ leer (nie aktiv) |
-| TUM Living | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Urbanski Hausverwaltung | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Versicherungskammer Bayern | 0 | 0.0 | 0/14707 | nie | ⚪ leer (nie aktiv) |
-| VfV München | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| VfW Verein für Wohnungskultur | 0 | 0.0 | 0/14707 | nie | ⚪ leer (nie aktiv) |
-| VITA-Hausverwaltung | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| VOGT Gebäudeverwaltung | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| VOGT Holger Immobilien | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
+| TERRA Danhuber | 0 | 0.0 | 0/14708 | nie | ⚪ leer (nie aktiv) |
+| TUM Living | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Urbanski Hausverwaltung | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Versicherungskammer Bayern | 0 | 0.0 | 0/14708 | nie | ⚪ leer (nie aktiv) |
+| VfV München | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| VfW Verein für Wohnungskultur | 0 | 0.0 | 0/14708 | nie | ⚪ leer (nie aktiv) |
+| VITA-Hausverwaltung | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| VOGT Gebäudeverwaltung | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| VOGT Holger Immobilien | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
 | Von Poll | 0 | 0.0 | 0/2 | nie | ⚪ leer (nie aktiv) |
-| VR-Bank München Land | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Walger Grundstücksverwaltung | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Walser Immobiliengruppe | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Westfalia Immobilienverwaltung | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| WG München-Pasing | 0 | 0.0 | 0/14707 | nie | ⚪ leer (nie aktiv) |
-| Wogeno München | 0 | 0.0 | 0/14707 | nie | ⚪ leer (nie aktiv) |
-| Wohnglück | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Wohnungsboerse | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Wottschal Marina / Immowot | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
-| Zenveo Hausverwaltung | 0 | 0.0 | 0/22019 | nie | ⚪ leer (nie aktiv) |
+| VR-Bank München Land | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Walger Grundstücksverwaltung | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Walser Immobiliengruppe | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Westfalia Immobilienverwaltung | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| WG München-Pasing | 0 | 0.0 | 0/14708 | nie | ⚪ leer (nie aktiv) |
+| Wogeno München | 0 | 0.0 | 0/14708 | nie | ⚪ leer (nie aktiv) |
+| Wohnglück | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Wohnungsboerse | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Wottschal Marina / Immowot | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
+| Zenveo Hausverwaltung | 0 | 0.0 | 0/22020 | nie | ⚪ leer (nie aktiv) |
