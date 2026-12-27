@@ -1,6 +1,6 @@
 # Adapter-Statistik
 
-_Auto-generiert. Letzter Run: 2026-12-27T09:03:18+00:00_  
+_Auto-generiert. Letzter Run: 2026-12-27T09:05:40+00:00_  
 _Total Runs: 22192_  
 _Letzte Run-Zusammenfassung: 492 scraped, 0 matches, 0 sent_
 
