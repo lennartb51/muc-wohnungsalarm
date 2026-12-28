@@ -1,8 +1,8 @@
 # Adapter-Statistik
 
-_Auto-generiert. Letzter Run: 2026-12-28T18:46:16+00:00_  
+_Auto-generiert. Letzter Run: 2026-12-28T18:48:52+00:00_  
 _Total Runs: 22330_  
-_Letzte Run-Zusammenfassung: 451 scraped, 0 matches, 0 sent_
+_Letzte Run-Zusammenfassung: 493 scraped, 0 matches, 0 sent_
 
 ## Adapter-Übersicht
 
@@ -22,19 +22,19 @@ _Letzte Run-Zusammenfassung: 451 scraped, 0 matches, 0 sent_
 | BVK Immobilien | 427071 | 28.4 | 14993/15018 | vor 0min | 🟢 aktiv |
 | FAZ Immobilien | 424773 | 19.0 | 22299/22330 | vor 0min | 🟢 aktiv |
 | WG-Gesucht | 397936 | 17.8 | 14314/22330 | vor 74d | 🟡 inaktiv (lange leer) |
-| Engel & Völkers | 354312 | 15.9 | 22109/22330 | vor 12min | 🟢 aktiv |
+| Engel & Völkers | 354322 | 15.9 | 22110/22330 | vor 0min | 🟢 aktiv |
 | Heimhuber Immobilien | 246610 | 11.0 | 22294/22330 | vor 0min | 🟢 aktiv |
 | Wegener Immobilien | 245600 | 11.0 | 22328/22330 | vor 0min | 🟢 aktiv |
-| Wohnreferat München | 228548 | 10.2 | 21624/22330 | vor 12min | 🟢 aktiv |
+| Wohnreferat München | 228556 | 10.2 | 21625/22330 | vor 0min | 🟢 aktiv |
 | Idowa Altstadt-Lehel | 225209 | 10.1 | 22295/22330 | vor 0min | 🟢 aktiv |
 | Immo-Hyp | 199002 | 8.9 | 22283/22330 | vor 0min | 🟢 aktiv |
 | Ab ins Zuhause | 163209 | 7.3 | 20429/22330 | vor 0min | 🟢 aktiv |
 | Hegerich Immobilien | 155959 | 7.0 | 22293/22330 | vor 0min | 🟢 aktiv |
 | Franziskanerhof | 139539 | 6.2 | 22306/22330 | vor 0min | 🟢 aktiv |
-| EP Immobilien | 127899 | 5.7 | 21859/22330 | vor 12min | 🟢 aktiv |
+| EP Immobilien | 127908 | 5.7 | 21860/22330 | vor 0min | 🟢 aktiv |
 | Rosenberger Immobilien | 127484 | 5.7 | 22219/22330 | vor 0min | 🟢 aktiv |
 | Chalet Immobilien | 122918 | 5.5 | 22309/22330 | vor 0min | 🟢 aktiv |
-| Sedlmayr AG | 121724 | 5.5 | 21593/22330 | vor 12min | 🟢 aktiv |
+| Sedlmayr AG | 121728 | 5.5 | 21594/22330 | vor 0min | 🟢 aktiv |
 | Immler Martin Hausverwaltung | 120538 | 5.4 | 22330/22330 | vor 0min | 🟢 aktiv |
 | Norbert Marte Immobilien | 115037 | 5.2 | 12690/22330 | vor 0min | 🟢 aktiv |
 | ImmoSmart | 106921 | 4.8 | 19500/22330 | vor 11d | 🟡 inaktiv (lange leer) |
@@ -44,8 +44,8 @@ _Letzte Run-Zusammenfassung: 451 scraped, 0 matches, 0 sent_
 | VS Immobilienservice | 79019 | 3.5 | 22324/22330 | vor 0min | 🟢 aktiv |
 | GVG Net | 71743 | 3.2 | 22286/22330 | vor 0min | 🟢 aktiv |
 | KSWM | 66919 | 3.0 | 21207/22330 | vor 0min | 🟢 aktiv |
-| LPE Immobilien | 66571 | 3.0 | 19352/22330 | vor 12min | 🟢 aktiv |
-| Scheel Immobilien | 53629 | 2.4 | 22105/22330 | vor 0min | 🟢 aktiv |
+| LPE Immobilien | 66573 | 3.0 | 19353/22330 | vor 0min | 🟢 aktiv |
+| Scheel Immobilien | 53628 | 2.4 | 22105/22330 | vor 0min | 🟢 aktiv |
 | Alsaol | 52784 | 2.4 | 22316/22330 | vor 0min | 🟢 aktiv |
 | HI Wohnbau | 51773 | 2.3 | 22317/22330 | vor 0min | 🟢 aktiv |
 | Kleinanzeigen | 51249 | 2.3 | 10592/22330 | vor 118d | 🟡 inaktiv (lange leer) |
@@ -60,7 +60,7 @@ _Letzte Run-Zusammenfassung: 451 scraped, 0 matches, 0 sent_
 | Immobilien Schneider | 19955 | 0.9 | 19955/22330 | vor 0min | 🟢 aktiv |
 | Immovision München | 16957 | 0.8 | 16957/22330 | vor 21d | 🟡 inaktiv (lange leer) |
 | Lehmann Hueber | 15941 | 0.7 | 6060/22330 | vor 161d | 🟡 inaktiv (lange leer) |
-| Finestep Immobilien | 13245 | 0.6 | 1521/22330 | vor 12min | 🟢 aktiv |
+| Finestep Immobilien | 13254 | 0.6 | 1522/22330 | vor 0min | 🟢 aktiv |
 | HARPUT | 12804 | 0.6 | 2476/22330 | vor 0min | 🟢 aktiv |
 | Wagnis | 12726 | 0.6 | 12726/22330 | vor 0min | 🟢 aktiv |
 | Isar Wohnbaugenossenschaft (IWG) | 11548 | 0.8 | 11548/15018 | vor 33d | 🟡 inaktiv (lange leer) |
@@ -68,8 +68,8 @@ _Letzte Run-Zusammenfassung: 451 scraped, 0 matches, 0 sent_
 | Immobilie1 | 5144 | 0.2 | 5144/22330 | vor 84d | 🟡 inaktiv (lange leer) |
 | Schmid Stefan Hausverwaltung | 4785 | 0.2 | 4018/22330 | vor 0min | 🟢 aktiv |
 | Riedl Hausverwaltung | 3669 | 0.2 | 1449/22330 | vor 0min | 🟢 aktiv |
-| Email Inbox | 3088 | 0.1 | 2317/22330 | vor 58min | 🟢 aktiv |
-| Friedl Maier Immobilien | 1911 | 0.1 | 1911/22330 | vor 12min | 🟢 aktiv |
+| Email Inbox | 3088 | 0.1 | 2317/22330 | vor 1h | 🟢 aktiv |
+| Friedl Maier Immobilien | 1912 | 0.1 | 1912/22330 | vor 0min | 🟢 aktiv |
 | EBM München | 1746 | 0.1 | 1739/22330 | vor 14d | 🟡 inaktiv (lange leer) |
 | Immowelt | 64 | 0.0 | 2/22330 | vor 166d | 🟡 inaktiv (lange leer) |
 | Drescher Immobilien | 20 | 10.0 | 2/2 | vor 222d | 🟢 aktiv |
