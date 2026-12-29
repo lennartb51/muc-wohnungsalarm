@@ -1,8 +1,8 @@
 # Adapter-Statistik
 
-_Auto-generiert. Letzter Run: 2026-12-29T02:16:50+00:00_  
+_Auto-generiert. Letzter Run: 2026-12-29T02:19:30+00:00_  
 _Total Runs: 22360_  
-_Letzte Run-Zusammenfassung: 494 scraped, 0 matches, 0 sent_
+_Letzte Run-Zusammenfassung: 493 scraped, 0 matches, 0 sent_
 
 ## Adapter-Übersicht
 
@@ -45,7 +45,7 @@ _Letzte Run-Zusammenfassung: 494 scraped, 0 matches, 0 sent_
 | GVG Net | 71833 | 3.2 | 22316/22360 | vor 0min | 🟢 aktiv |
 | KSWM | 67069 | 3.0 | 21237/22360 | vor 0min | 🟢 aktiv |
 | LPE Immobilien | 66631 | 3.0 | 19382/22360 | vor 0min | 🟢 aktiv |
-| Scheel Immobilien | 53699 | 2.4 | 22135/22360 | vor 0min | 🟢 aktiv |
+| Scheel Immobilien | 53698 | 2.4 | 22135/22360 | vor 0min | 🟢 aktiv |
 | Alsaol | 52814 | 2.4 | 22346/22360 | vor 0min | 🟢 aktiv |
 | HI Wohnbau | 51923 | 2.3 | 22347/22360 | vor 0min | 🟢 aktiv |
 | Kleinanzeigen | 51249 | 2.3 | 10592/22360 | vor 118d | 🟡 inaktiv (lange leer) |
