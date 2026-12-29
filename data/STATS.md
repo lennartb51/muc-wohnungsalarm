@@ -1,6 +1,6 @@
 # Adapter-Statistik
 
-_Auto-generiert. Letzter Run: 2026-12-29T09:46:47+00:00_  
+_Auto-generiert. Letzter Run: 2026-12-29T09:49:08+00:00_  
 _Total Runs: 22389_  
 _Letzte Run-Zusammenfassung: 489 scraped, 0 matches, 0 sent_
 
@@ -21,7 +21,7 @@ _Letzte Run-Zusammenfassung: 489 scraped, 0 matches, 0 sent_
 | Idowa | 447926 | 20.0 | 22361/22389 | vor 0min | 🟢 aktiv |
 | BVK Immobilien | 429726 | 28.5 | 15052/15077 | vor 0min | 🟢 aktiv |
 | FAZ Immobilien | 425862 | 19.0 | 22358/22389 | vor 0min | 🟢 aktiv |
-| WG-Gesucht | 397936 | 17.8 | 14314/22389 | vor 74d | 🟡 inaktiv (lange leer) |
+| WG-Gesucht | 397936 | 17.8 | 14314/22389 | vor 75d | 🟡 inaktiv (lange leer) |
 | Engel & Völkers | 354882 | 15.9 | 22166/22389 | vor 0min | 🟢 aktiv |
 | Heimhuber Immobilien | 247200 | 11.0 | 22353/22389 | vor 0min | 🟢 aktiv |
 | Wegener Immobilien | 246249 | 11.0 | 22387/22389 | vor 0min | 🟢 aktiv |
