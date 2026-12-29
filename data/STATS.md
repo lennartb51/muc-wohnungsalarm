@@ -1,6 +1,6 @@
 # Adapter-Statistik
 
-_Auto-generiert. Letzter Run: 2026-12-29T23:16:13+00:00_  
+_Auto-generiert. Letzter Run: 2026-12-29T23:18:34+00:00_  
 _Total Runs: 22443_  
 _Letzte Run-Zusammenfassung: 484 scraped, 0 matches, 0 sent_
 
@@ -33,7 +33,7 @@ _Letzte Run-Zusammenfassung: 484 scraped, 0 matches, 0 sent_
 | Franziskanerhof | 140961 | 6.3 | 22419/22443 | vor 0min | 🟢 aktiv |
 | EP Immobilien | 128799 | 5.7 | 21959/22443 | vor 0min | 🟢 aktiv |
 | Rosenberger Immobilien | 128268 | 5.7 | 22331/22443 | vor 0min | 🟢 aktiv |
-| Chalet Immobilien | 123478 | 5.5 | 22421/22443 | vor 12min | 🟢 aktiv |
+| Chalet Immobilien | 123478 | 5.5 | 22421/22443 | vor 14min | 🟢 aktiv |
 | Sedlmayr AG | 122112 | 5.4 | 21690/22443 | vor 0min | 🟢 aktiv |
 | Immler Martin Hausverwaltung | 120990 | 5.4 | 22443/22443 | vor 0min | 🟢 aktiv |
 | Norbert Marte Immobilien | 116054 | 5.2 | 12803/22443 | vor 0min | 🟢 aktiv |
@@ -68,7 +68,7 @@ _Letzte Run-Zusammenfassung: 484 scraped, 0 matches, 0 sent_
 | Immobilie1 | 5144 | 0.2 | 5144/22443 | vor 85d | 🟡 inaktiv (lange leer) |
 | Schmid Stefan Hausverwaltung | 4895 | 0.2 | 4128/22443 | vor 0min | 🟢 aktiv |
 | Riedl Hausverwaltung | 3893 | 0.2 | 1561/22443 | vor 0min | 🟢 aktiv |
-| Email Inbox | 3111 | 0.1 | 2327/22443 | vor 12min | 🟢 aktiv |
+| Email Inbox | 3111 | 0.1 | 2327/22443 | vor 14min | 🟢 aktiv |
 | Friedl Maier Immobilien | 2008 | 0.1 | 2008/22443 | vor 0min | 🟢 aktiv |
 | EBM München | 1746 | 0.1 | 1739/22443 | vor 15d | 🟡 inaktiv (lange leer) |
 | Immowelt | 64 | 0.0 | 2/22443 | vor 167d | 🟡 inaktiv (lange leer) |
