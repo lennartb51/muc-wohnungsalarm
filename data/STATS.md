@@ -8,68 +8,68 @@ _Letzte Run-Zusammenfassung: 494 scraped, 0 matches, 0 sent_
 
 | Adapter | Scraped (Σ) | Avg/Run | Runs aktiv | Letzte Aktivität | Status |
 |---|---:|---:|---|---|---|
-| Park Avenue Immobilien | 816623 | 36.5 | 22078/22368 | vor 0min | 🟢 aktiv |
-| KPC Immobilien | 742354 | 35.7 | 20787/20801 | vor 0min | 🟢 aktiv |
-| Immobilien Schlamp | 686214 | 30.7 | 22217/22368 | vor 0min | 🟢 aktiv |
-| Pandion Service | 599650 | 26.8 | 22360/22368 | vor 0min | 🟢 aktiv |
-| WSB Bayern | 597782 | 26.7 | 21619/22368 | vor 0min | 🟢 aktiv |
+| Park Avenue Immobilien | 816623 | 36.5 | 22078/22368 | vor 5min | 🟢 aktiv |
+| KPC Immobilien | 742354 | 35.7 | 20787/20801 | vor 5min | 🟢 aktiv |
+| Immobilien Schlamp | 686214 | 30.7 | 22217/22368 | vor 5min | 🟢 aktiv |
+| Pandion Service | 599650 | 26.8 | 22360/22368 | vor 5min | 🟢 aktiv |
+| WSB Bayern | 597782 | 26.7 | 21619/22368 | vor 5min | 🟢 aktiv |
 | Citigrund | 596772 | 81.6 | 7151/7312 | vor 149d | 🟢 aktiv |
-| ohne-makler.net | 536659 | 24.0 | 22361/22368 | vor 0min | 🟢 aktiv |
-| Nuroa | 504612 | 22.6 | 22232/22368 | vor 0min | 🟢 aktiv |
-| Immobilo | 463133 | 20.7 | 22338/22368 | vor 0min | 🟢 aktiv |
-| SZ Immobilien | 458207 | 20.5 | 22345/22368 | vor 0min | 🟢 aktiv |
-| Idowa | 447538 | 20.0 | 22340/22368 | vor 0min | 🟢 aktiv |
-| BVK Immobilien | 428781 | 28.5 | 15031/15056 | vor 0min | 🟢 aktiv |
-| FAZ Immobilien | 425495 | 19.0 | 22337/22368 | vor 0min | 🟢 aktiv |
+| ohne-makler.net | 536659 | 24.0 | 22361/22368 | vor 5min | 🟢 aktiv |
+| Nuroa | 504612 | 22.6 | 22232/22368 | vor 5min | 🟢 aktiv |
+| Immobilo | 463133 | 20.7 | 22338/22368 | vor 5min | 🟢 aktiv |
+| SZ Immobilien | 458207 | 20.5 | 22345/22368 | vor 5min | 🟢 aktiv |
+| Idowa | 447538 | 20.0 | 22340/22368 | vor 5min | 🟢 aktiv |
+| BVK Immobilien | 428781 | 28.5 | 15031/15056 | vor 5min | 🟢 aktiv |
+| FAZ Immobilien | 425495 | 19.0 | 22337/22368 | vor 5min | 🟢 aktiv |
 | WG-Gesucht | 397936 | 17.8 | 14314/22368 | vor 74d | 🟡 inaktiv (lange leer) |
-| Engel & Völkers | 354702 | 15.9 | 22148/22368 | vor 0min | 🟢 aktiv |
-| Heimhuber Immobilien | 246990 | 11.0 | 22332/22368 | vor 0min | 🟢 aktiv |
-| Wegener Immobilien | 246018 | 11.0 | 22366/22368 | vor 0min | 🟢 aktiv |
-| Wohnreferat München | 228828 | 10.2 | 21659/22368 | vor 0min | 🟢 aktiv |
-| Idowa Altstadt-Lehel | 225399 | 10.1 | 22333/22368 | vor 0min | 🟢 aktiv |
-| Immo-Hyp | 199420 | 8.9 | 22321/22368 | vor 0min | 🟢 aktiv |
-| Ab ins Zuhause | 163513 | 7.3 | 20467/22368 | vor 0min | 🟢 aktiv |
-| Hegerich Immobilien | 156225 | 7.0 | 22331/22368 | vor 0min | 🟢 aktiv |
-| Franziskanerhof | 140033 | 6.3 | 22344/22368 | vor 0min | 🟢 aktiv |
-| EP Immobilien | 128214 | 5.7 | 21894/22368 | vor 0min | 🟢 aktiv |
-| Rosenberger Immobilien | 127750 | 5.7 | 22257/22368 | vor 0min | 🟢 aktiv |
-| Chalet Immobilien | 123108 | 5.5 | 22347/22368 | vor 0min | 🟢 aktiv |
-| Sedlmayr AG | 121860 | 5.4 | 21627/22368 | vor 0min | 🟢 aktiv |
-| Immler Martin Hausverwaltung | 120690 | 5.4 | 22368/22368 | vor 0min | 🟢 aktiv |
-| Norbert Marte Immobilien | 115379 | 5.2 | 12728/22368 | vor 0min | 🟢 aktiv |
+| Engel & Völkers | 354702 | 15.9 | 22148/22368 | vor 5min | 🟢 aktiv |
+| Heimhuber Immobilien | 246990 | 11.0 | 22332/22368 | vor 5min | 🟢 aktiv |
+| Wegener Immobilien | 246018 | 11.0 | 22366/22368 | vor 5min | 🟢 aktiv |
+| Wohnreferat München | 228828 | 10.2 | 21659/22368 | vor 5min | 🟢 aktiv |
+| Idowa Altstadt-Lehel | 225399 | 10.1 | 22333/22368 | vor 5min | 🟢 aktiv |
+| Immo-Hyp | 199420 | 8.9 | 22321/22368 | vor 5min | 🟢 aktiv |
+| Ab ins Zuhause | 163513 | 7.3 | 20467/22368 | vor 5min | 🟢 aktiv |
+| Hegerich Immobilien | 156225 | 7.0 | 22331/22368 | vor 5min | 🟢 aktiv |
+| Franziskanerhof | 140033 | 6.3 | 22344/22368 | vor 5min | 🟢 aktiv |
+| EP Immobilien | 128214 | 5.7 | 21894/22368 | vor 5min | 🟢 aktiv |
+| Rosenberger Immobilien | 127750 | 5.7 | 22257/22368 | vor 5min | 🟢 aktiv |
+| Chalet Immobilien | 123108 | 5.5 | 22347/22368 | vor 5min | 🟢 aktiv |
+| Sedlmayr AG | 121860 | 5.4 | 21627/22368 | vor 5min | 🟢 aktiv |
+| Immler Martin Hausverwaltung | 120690 | 5.4 | 22368/22368 | vor 5min | 🟢 aktiv |
+| Norbert Marte Immobilien | 115379 | 5.2 | 12728/22368 | vor 5min | 🟢 aktiv |
 | ImmoSmart | 106921 | 4.8 | 19500/22368 | vor 11d | 🟡 inaktiv (lange leer) |
-| Pienzenauer Immobilien | 106296 | 4.8 | 17929/22366 | vor 0min | 🟢 aktiv |
-| Rohrer Firmengruppe | 89233 | 4.0 | 22236/22368 | vor 0min | 🟢 aktiv |
-| DIBAG | 87668 | 3.9 | 21917/22368 | vor 0min | 🟢 aktiv |
-| VS Immobilienservice | 79133 | 3.5 | 22362/22368 | vor 0min | 🟢 aktiv |
-| GVG Net | 71857 | 3.2 | 22324/22368 | vor 0min | 🟢 aktiv |
-| KSWM | 67109 | 3.0 | 21245/22368 | vor 0min | 🟢 aktiv |
-| LPE Immobilien | 66645 | 3.0 | 19389/22368 | vor 0min | 🟢 aktiv |
-| Scheel Immobilien | 53715 | 2.4 | 22143/22368 | vor 0min | 🟢 aktiv |
-| Alsaol | 52822 | 2.4 | 22354/22368 | vor 0min | 🟢 aktiv |
-| HI Wohnbau | 51963 | 2.3 | 22355/22368 | vor 0min | 🟢 aktiv |
+| Pienzenauer Immobilien | 106296 | 4.8 | 17929/22366 | vor 5min | 🟢 aktiv |
+| Rohrer Firmengruppe | 89233 | 4.0 | 22236/22368 | vor 5min | 🟢 aktiv |
+| DIBAG | 87668 | 3.9 | 21917/22368 | vor 5min | 🟢 aktiv |
+| VS Immobilienservice | 79133 | 3.5 | 22362/22368 | vor 5min | 🟢 aktiv |
+| GVG Net | 71857 | 3.2 | 22324/22368 | vor 5min | 🟢 aktiv |
+| KSWM | 67109 | 3.0 | 21245/22368 | vor 5min | 🟢 aktiv |
+| LPE Immobilien | 66645 | 3.0 | 19389/22368 | vor 5min | 🟢 aktiv |
+| Scheel Immobilien | 53715 | 2.4 | 22143/22368 | vor 5min | 🟢 aktiv |
+| Alsaol | 52822 | 2.4 | 22354/22368 | vor 5min | 🟢 aktiv |
+| HI Wohnbau | 51963 | 2.3 | 22355/22368 | vor 5min | 🟢 aktiv |
 | Kleinanzeigen | 51249 | 2.3 | 10592/22368 | vor 118d | 🟡 inaktiv (lange leer) |
-| Rogers Immobilien | 41970 | 1.9 | 20976/22368 | vor 0min | 🟢 aktiv |
-| KLN Immobilien | 38761 | 1.7 | 19936/22368 | vor 0min | 🟢 aktiv |
-| Südhausbau | 37786 | 1.7 | 21687/22368 | vor 0min | 🟢 aktiv |
+| Rogers Immobilien | 41970 | 1.9 | 20976/22368 | vor 5min | 🟢 aktiv |
+| KLN Immobilien | 38761 | 1.7 | 19936/22368 | vor 5min | 🟢 aktiv |
+| Südhausbau | 37786 | 1.7 | 21687/22368 | vor 5min | 🟢 aktiv |
 | Eichler Immobilien | 26754 | 1.2 | 12683/22368 | vor 84d | 🟡 inaktiv (lange leer) |
-| DAHLER München | 22346 | 1.0 | 22346/22368 | vor 0min | 🟢 aktiv |
-| Vonovia | 22345 | 1.0 | 22345/22368 | vor 0min | 🟢 aktiv |
-| Maier Immobilien | 22042 | 1.0 | 22042/22368 | vor 0min | 🟢 aktiv |
-| Dawonia | 21141 | 0.9 | 21141/22368 | vor 0min | 🟢 aktiv |
-| Immobilien Schneider | 19993 | 0.9 | 19993/22368 | vor 0min | 🟢 aktiv |
+| DAHLER München | 22346 | 1.0 | 22346/22368 | vor 5min | 🟢 aktiv |
+| Vonovia | 22345 | 1.0 | 22345/22368 | vor 5min | 🟢 aktiv |
+| Maier Immobilien | 22042 | 1.0 | 22042/22368 | vor 5min | 🟢 aktiv |
+| Dawonia | 21141 | 0.9 | 21141/22368 | vor 5min | 🟢 aktiv |
+| Immobilien Schneider | 19993 | 0.9 | 19993/22368 | vor 5min | 🟢 aktiv |
 | Immovision München | 16957 | 0.8 | 16957/22368 | vor 22d | 🟡 inaktiv (lange leer) |
 | Lehmann Hueber | 15941 | 0.7 | 6060/22368 | vor 161d | 🟡 inaktiv (lange leer) |
-| Finestep Immobilien | 13560 | 0.6 | 1556/22368 | vor 0min | 🟢 aktiv |
-| HARPUT | 12994 | 0.6 | 2514/22368 | vor 0min | 🟢 aktiv |
-| Wagnis | 12763 | 0.6 | 12763/22368 | vor 0min | 🟢 aktiv |
+| Finestep Immobilien | 13560 | 0.6 | 1556/22368 | vor 5min | 🟢 aktiv |
+| HARPUT | 12994 | 0.6 | 2514/22368 | vor 5min | 🟢 aktiv |
+| Wagnis | 12763 | 0.6 | 12763/22368 | vor 5min | 🟢 aktiv |
 | Isar Wohnbaugenossenschaft (IWG) | 11548 | 0.8 | 11548/15056 | vor 33d | 🟡 inaktiv (lange leer) |
 | Egger Immobilien | 8452 | 0.4 | 8452/22368 | vor 137d | 🟡 inaktiv (lange leer) |
 | Immobilie1 | 5144 | 0.2 | 5144/22368 | vor 84d | 🟡 inaktiv (lange leer) |
-| Schmid Stefan Hausverwaltung | 4821 | 0.2 | 4054/22368 | vor 0min | 🟢 aktiv |
-| Riedl Hausverwaltung | 3745 | 0.2 | 1487/22368 | vor 0min | 🟢 aktiv |
+| Schmid Stefan Hausverwaltung | 4821 | 0.2 | 4054/22368 | vor 5min | 🟢 aktiv |
+| Riedl Hausverwaltung | 3745 | 0.2 | 1487/22368 | vor 5min | 🟢 aktiv |
 | Email Inbox | 3092 | 0.1 | 2319/22368 | vor 7h | 🟢 aktiv |
-| Friedl Maier Immobilien | 1946 | 0.1 | 1946/22368 | vor 0min | 🟢 aktiv |
+| Friedl Maier Immobilien | 1946 | 0.1 | 1946/22368 | vor 5min | 🟢 aktiv |
 | EBM München | 1746 | 0.1 | 1739/22368 | vor 14d | 🟡 inaktiv (lange leer) |
 | Immowelt | 64 | 0.0 | 2/22368 | vor 167d | 🟡 inaktiv (lange leer) |
 | Drescher Immobilien | 20 | 10.0 | 2/2 | vor 222d | 🟢 aktiv |
