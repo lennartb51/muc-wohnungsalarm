@@ -1,8 +1,8 @@
 # Adapter-Statistik
 
-_Auto-generiert. Letzter Run: 2026-12-31T14:45:32+00:00_  
+_Auto-generiert. Letzter Run: 2026-12-31T14:48:28+00:00_  
 _Total Runs: 22601_  
-_Letzte Run-Zusammenfassung: 493 scraped, 1 matches, 1 sent_
+_Letzte Run-Zusammenfassung: 464 scraped, 1 matches, 1 sent_
 
 ## Adapter-Übersicht
 
@@ -16,7 +16,7 @@ _Letzte Run-Zusammenfassung: 493 scraped, 1 matches, 1 sent_
 | Citigrund | 596772 | 81.6 | 7151/7312 | vor 152d | 🟢 aktiv |
 | ohne-makler.net | 542251 | 24.0 | 22594/22601 | vor 0min | 🟢 aktiv |
 | Nuroa | 510437 | 22.6 | 22465/22601 | vor 0min | 🟢 aktiv |
-| Immobilo | 467961 | 20.7 | 22570/22601 | vor 0min | 🟢 aktiv |
+| Immobilo | 467962 | 20.7 | 22570/22601 | vor 0min | 🟢 aktiv |
 | SZ Immobilien | 463079 | 20.5 | 22577/22601 | vor 0min | 🟢 aktiv |
 | Idowa | 451753 | 20.0 | 22573/22601 | vor 0min | 🟢 aktiv |
 | BVK Immobilien | 439461 | 28.7 | 15264/15289 | vor 0min | 🟢 aktiv |
@@ -25,16 +25,16 @@ _Letzte Run-Zusammenfassung: 493 scraped, 1 matches, 1 sent_
 | Engel & Völkers | 356912 | 15.8 | 22369/22601 | vor 0min | 🟢 aktiv |
 | Heimhuber Immobilien | 249320 | 11.0 | 22565/22601 | vor 0min | 🟢 aktiv |
 | Wegener Immobilien | 248581 | 11.0 | 22599/22601 | vor 0min | 🟢 aktiv |
-| Wohnreferat München | 230420 | 10.2 | 21858/22601 | vor 0min | 🟢 aktiv |
+| Wohnreferat München | 230412 | 10.2 | 21857/22601 | vor 15min | 🟢 aktiv |
 | Idowa Altstadt-Lehel | 226564 | 10.0 | 22566/22601 | vor 0min | 🟢 aktiv |
 | Immo-Hyp | 202105 | 8.9 | 22554/22601 | vor 0min | 🟢 aktiv |
 | Ab ins Zuhause | 165353 | 7.3 | 20697/22601 | vor 0min | 🟢 aktiv |
 | Hegerich Immobilien | 157842 | 7.0 | 22562/22601 | vor 0min | 🟢 aktiv |
 | Franziskanerhof | 142857 | 6.3 | 22577/22601 | vor 0min | 🟢 aktiv |
-| EP Immobilien | 130041 | 5.8 | 22097/22601 | vor 0min | 🟢 aktiv |
+| EP Immobilien | 130032 | 5.8 | 22096/22601 | vor 15min | 🟢 aktiv |
 | Rosenberger Immobilien | 129532 | 5.7 | 22487/22601 | vor 0min | 🟢 aktiv |
 | Chalet Immobilien | 124263 | 5.5 | 22578/22601 | vor 0min | 🟢 aktiv |
-| Sedlmayr AG | 122656 | 5.4 | 21826/22601 | vor 0min | 🟢 aktiv |
+| Sedlmayr AG | 122652 | 5.4 | 21825/22601 | vor 15min | 🟢 aktiv |
 | Immler Martin Hausverwaltung | 121622 | 5.4 | 22601/22601 | vor 0min | 🟢 aktiv |
 | Norbert Marte Immobilien | 117476 | 5.2 | 12961/22601 | vor 0min | 🟢 aktiv |
 | Pienzenauer Immobilien | 109286 | 4.8 | 18159/22599 | vor 0min | 🟢 aktiv |
@@ -60,7 +60,7 @@ _Letzte Run-Zusammenfassung: 493 scraped, 1 matches, 1 sent_
 | Immobilien Schneider | 20226 | 0.9 | 20226/22601 | vor 0min | 🟢 aktiv |
 | Immovision München | 16957 | 0.8 | 16957/22601 | vor 24d | 🟡 inaktiv (lange leer) |
 | Lehmann Hueber | 15941 | 0.7 | 6060/22601 | vor 164d | 🟡 inaktiv (lange leer) |
-| Finestep Immobilien | 15204 | 0.7 | 1755/22601 | vor 0min | 🟢 aktiv |
+| Finestep Immobilien | 15196 | 0.7 | 1754/22601 | vor 15min | 🟢 aktiv |
 | HARPUT | 14149 | 0.6 | 2745/22601 | vor 0min | 🟢 aktiv |
 | Wagnis | 12994 | 0.6 | 12994/22601 | vor 0min | 🟢 aktiv |
 | Isar Wohnbaugenossenschaft (IWG) | 11548 | 0.8 | 11548/15289 | vor 36d | 🟡 inaktiv (lange leer) |
@@ -68,8 +68,8 @@ _Letzte Run-Zusammenfassung: 493 scraped, 1 matches, 1 sent_
 | Immobilie1 | 5144 | 0.2 | 5144/22601 | vor 87d | 🟡 inaktiv (lange leer) |
 | Schmid Stefan Hausverwaltung | 5049 | 0.2 | 4282/22601 | vor 0min | 🟢 aktiv |
 | Riedl Hausverwaltung | 4209 | 0.2 | 1719/22601 | vor 0min | 🟢 aktiv |
-| Email Inbox | 3122 | 0.1 | 2333/22601 | vor 57min | 🟢 aktiv |
-| Friedl Maier Immobilien | 2145 | 0.1 | 2145/22601 | vor 0min | 🟢 aktiv |
+| Email Inbox | 3122 | 0.1 | 2333/22601 | vor 1h | 🟢 aktiv |
+| Friedl Maier Immobilien | 2144 | 0.1 | 2144/22601 | vor 15min | 🟢 aktiv |
 | EBM München | 1746 | 0.1 | 1739/22601 | vor 17d | 🟡 inaktiv (lange leer) |
 | Immowelt | 64 | 0.0 | 2/22601 | vor 169d | 🟡 inaktiv (lange leer) |
 | Drescher Immobilien | 20 | 10.0 | 2/2 | vor 225d | 🟢 aktiv |
