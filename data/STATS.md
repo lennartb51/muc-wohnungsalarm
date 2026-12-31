@@ -1,8 +1,8 @@
 # Adapter-Statistik
 
-_Auto-generiert. Letzter Run: 2026-12-31T00:02:08+00:00_  
+_Auto-generiert. Letzter Run: 2026-12-31T00:05:12+00:00_  
 _Total Runs: 22543_  
-_Letzte Run-Zusammenfassung: 492 scraped, 0 matches, 0 sent_
+_Letzte Run-Zusammenfassung: 461 scraped, 0 matches, 0 sent_
 
 ## Adapter-Übersicht
 
@@ -25,16 +25,16 @@ _Letzte Run-Zusammenfassung: 492 scraped, 0 matches, 0 sent_
 | Engel & Völkers | 356342 | 15.8 | 22312/22543 | vor 0min | 🟢 aktiv |
 | Heimhuber Immobilien | 248740 | 11.0 | 22507/22543 | vor 0min | 🟢 aktiv |
 | Wegener Immobilien | 247943 | 11.0 | 22541/22543 | vor 0min | 🟢 aktiv |
-| Wohnreferat München | 230020 | 10.2 | 21808/22543 | vor 0min | 🟢 aktiv |
+| Wohnreferat München | 230012 | 10.2 | 21807/22543 | vor 17min | 🟢 aktiv |
 | Idowa Altstadt-Lehel | 226274 | 10.0 | 22508/22543 | vor 0min | 🟢 aktiv |
 | Immo-Hyp | 201467 | 8.9 | 22496/22543 | vor 0min | 🟢 aktiv |
 | Ab ins Zuhause | 164889 | 7.3 | 20639/22543 | vor 0min | 🟢 aktiv |
 | Hegerich Immobilien | 157436 | 7.0 | 22504/22543 | vor 0min | 🟢 aktiv |
 | Franziskanerhof | 142161 | 6.3 | 22519/22543 | vor 0min | 🟢 aktiv |
-| EP Immobilien | 129591 | 5.7 | 22047/22543 | vor 0min | 🟢 aktiv |
+| EP Immobilien | 129582 | 5.7 | 22046/22543 | vor 17min | 🟢 aktiv |
 | Rosenberger Immobilien | 129019 | 5.7 | 22430/22543 | vor 0min | 🟢 aktiv |
 | Chalet Immobilien | 123973 | 5.5 | 22520/22543 | vor 0min | 🟢 aktiv |
-| Sedlmayr AG | 122456 | 5.4 | 21776/22543 | vor 0min | 🟢 aktiv |
+| Sedlmayr AG | 122452 | 5.4 | 21775/22543 | vor 17min | 🟢 aktiv |
 | Immler Martin Hausverwaltung | 121390 | 5.4 | 22543/22543 | vor 0min | 🟢 aktiv |
 | Norbert Marte Immobilien | 116954 | 5.2 | 12903/22543 | vor 0min | 🟢 aktiv |
 | Pienzenauer Immobilien | 108532 | 4.8 | 18101/22541 | vor 0min | 🟢 aktiv |
@@ -45,7 +45,7 @@ _Letzte Run-Zusammenfassung: 492 scraped, 0 matches, 0 sent_
 | GVG Net | 72382 | 3.2 | 22499/22543 | vor 0min | 🟢 aktiv |
 | KSWM | 67972 | 3.0 | 21420/22543 | vor 0min | 🟢 aktiv |
 | LPE Immobilien | 66975 | 3.0 | 19554/22543 | vor 0min | 🟢 aktiv |
-| Scheel Immobilien | 54190 | 2.4 | 22318/22543 | vor 0min | 🟢 aktiv |
+| Scheel Immobilien | 54189 | 2.4 | 22318/22543 | vor 0min | 🟢 aktiv |
 | Alsaol | 52997 | 2.4 | 22529/22543 | vor 0min | 🟢 aktiv |
 | HI Wohnbau | 52838 | 2.3 | 22530/22543 | vor 0min | 🟢 aktiv |
 | Kleinanzeigen | 51249 | 2.3 | 10592/22543 | vor 120d | 🟡 inaktiv (lange leer) |
@@ -60,7 +60,7 @@ _Letzte Run-Zusammenfassung: 492 scraped, 0 matches, 0 sent_
 | Immobilien Schneider | 20168 | 0.9 | 20168/22543 | vor 0min | 🟢 aktiv |
 | Immovision München | 16957 | 0.8 | 16957/22543 | vor 24d | 🟡 inaktiv (lange leer) |
 | Lehmann Hueber | 15941 | 0.7 | 6060/22543 | vor 163d | 🟡 inaktiv (lange leer) |
-| Finestep Immobilien | 14804 | 0.7 | 1705/22543 | vor 0min | 🟢 aktiv |
+| Finestep Immobilien | 14796 | 0.7 | 1704/22543 | vor 17min | 🟢 aktiv |
 | HARPUT | 13859 | 0.6 | 2687/22543 | vor 0min | 🟢 aktiv |
 | Wagnis | 12936 | 0.6 | 12936/22543 | vor 0min | 🟢 aktiv |
 | Isar Wohnbaugenossenschaft (IWG) | 11548 | 0.8 | 11548/15231 | vor 35d | 🟡 inaktiv (lange leer) |
@@ -69,7 +69,7 @@ _Letzte Run-Zusammenfassung: 492 scraped, 0 matches, 0 sent_
 | Schmid Stefan Hausverwaltung | 4993 | 0.2 | 4226/22543 | vor 0min | 🟢 aktiv |
 | Riedl Hausverwaltung | 4093 | 0.2 | 1661/22543 | vor 0min | 🟢 aktiv |
 | Email Inbox | 3120 | 0.1 | 2332/22543 | vor 7h | 🟢 aktiv |
-| Friedl Maier Immobilien | 2095 | 0.1 | 2095/22543 | vor 0min | 🟢 aktiv |
+| Friedl Maier Immobilien | 2094 | 0.1 | 2094/22543 | vor 17min | 🟢 aktiv |
 | EBM München | 1746 | 0.1 | 1739/22543 | vor 16d | 🟡 inaktiv (lange leer) |
 | Immowelt | 64 | 0.0 | 2/22543 | vor 168d | 🟡 inaktiv (lange leer) |
 | Drescher Immobilien | 20 | 10.0 | 2/2 | vor 224d | 🟢 aktiv |
